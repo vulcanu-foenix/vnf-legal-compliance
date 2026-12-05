@@ -72,6 +72,16 @@
       "kind": "reference-service",
       "revision": null,
       "status": "discontinued"
+    },
+    {
+      "id": "contrib-zxx",
+      "name": "Assay trial word list contributed through Assay",
+      "url": "seed/zxx.internal.json",
+      "license": "CC-BY-4.0",
+      "licenseFile": null,
+      "attribution": "Contributed by pull request to vnf-legal-compliance, made and checked with Assay. Not an official or academically validated list.",
+      "kind": "word-list",
+      "revision": "contrib-1"
     }
   ],
   "excludeUpstreamNote": "Upstream entries dropped on import because they are ordinary words or harmless phrases: ru какая разница (what difference does it make), офигеть (wow), голый and обнаженный (naked), хрен (horseradish), хапать (grab), бугор (hill), фига and на фиг (mild), gol, byk (bull); en ho and hoe (Vietnamese words and names; whore stays). Reviewed by VNF engineering, not a native speaker.",

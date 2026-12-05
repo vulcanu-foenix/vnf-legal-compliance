@@ -1221,6 +1221,16 @@
       "source": "legal-review-2026-11-18",
       "note": "shock text is capped at review; the image-gore media rule still blocks.",
       "fixture": false
+    },
+    {
+      "text": "this line only holds assaytrial for a trial",
+      "languages": [
+        "zxx"
+      ],
+      "expect": {
+        "decision": "review"
+      },
+      "source": "contributed-2026-12-05"
     }
   ]
 }

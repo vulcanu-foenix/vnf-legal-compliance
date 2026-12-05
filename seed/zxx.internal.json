@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "language": "zxx",
+  "source": "contrib-zxx",
+  "note": "Assay trial: contributed through Assay, not reviewed by a native speaker yet.",
+  "groups": [
+    {
+      "category": "profanity",
+      "severity": 2,
+      "reviewed": false,
+      "note": "Contributed 2026-12-05 through Assay; proposed levels: assaytrial 2. To review before it counts as reviewed.",
+      "terms": [
+        "assaytrial"
+      ]
+    }
+  ]
+}
