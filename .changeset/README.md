@@ -12,4 +12,4 @@ Every pull request that changes the pack adds one Markdown file here. Assay writ
 
 - The level follows `pack.json`: `major` when a schema or the meaning of a field changes, `minor` for terms, categories, exceptions, patterns or severities, `patch` for descriptions and golden cases.
 - A changeset counts terms. It never names one.
-- At release the maintainer rebuilds `terms/` (`npm run fetch-upstream`, `npm run import`), raises `version` and `released` in `pack.json` by the highest level, and removes the files.
+- At release the maintainer rebuilds `terms/` and raises `version` and `released` in `pack.json` by the highest level; the release commit removes the files it gathers.
