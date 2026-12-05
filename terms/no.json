@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "language": "no",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "asshole",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "dritt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "drittsekk",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "faen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "faen i helvete",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fan",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fanken",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fitte",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "føkk",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "føkka",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "føkkings",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "forbanna",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "forbannet",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "forjævlig",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fuck",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fy faen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "helvete",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "helvetet",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jævla",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jævlig",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kuk",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kukene",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kuker",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "morraknuller",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "morrapuler",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nigger",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pakkis",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pikk",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pokker",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ræva",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ræven",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "satan",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "shit",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "sinnsykt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "skitt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "sotrør",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ståpikk",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ståpikkene",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ståpikker",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "svartheiteste",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

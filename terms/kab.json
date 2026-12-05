@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "language": "kab",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "abbuc",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "aḥeččun",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ajeḥniḍ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "aqerqur",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "asxuẓeḍ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "awellaq",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "axuzziḍ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "aεeṭṭuḍ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "iḥeččan",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "iḥeččunen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "iwellaqen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qqan",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qqant",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qqiɣ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qqu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qquɣ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "taḥeččunt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "taxna",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tteqqun",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tteqqunt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "uqan",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

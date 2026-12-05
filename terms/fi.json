@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "language": "fi",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "alfred nussi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "äpärä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bylsiä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "haahka",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "haista paska",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "haista vittu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hässiä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hatullinen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "helvetisti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hevonkuusi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hevonpaska",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hevonperse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hevonvittu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hevonvitunperse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hitosti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "hitto",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "huorata",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jätkä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "juosten kustu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jutku",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jutsku",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kananpaska",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "koiranpaska",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kuin esterin perseestä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kulli",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kullinluikaus",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kuppainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kusaista",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kuseksia",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kusettaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kusi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kusipää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kusta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrpä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrpänaama",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrpiä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrpiintyä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrpiintynyt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "kyrvitys",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "lahtari",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "lutka",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "molo",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "molopää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mulkero",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mulkku",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mulkvisti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "muna",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "munapää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "munaton",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mutakuono",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mutiainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "naida",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nainti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "narttu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "neekeri",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nekru",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nuolla persettä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nussia",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nussija",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nussinta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paljaalla",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "palli",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pallit",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paneskella",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "panettaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "panna",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pano",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pantava",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paska",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskamainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskanmarjat",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskantaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskapää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskapuhe",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskattaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskiainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paskoa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pehko",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pentele",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perkele",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perkeleesti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "persaukinen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perseääliö",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perseennuolija",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perseet olalla",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "persereikä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "persläpi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "perspano",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "persvako",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pilkunnussija",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pillu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pillut",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pipari",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "piru",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pistää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pyllyvako",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "rättipää",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "reikä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "reva",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ripsipiirakka",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "runkata",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "runkkari",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "runkkaus",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "runkku",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ryssä",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "saatanasti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "suklaaosasto",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tavara",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "toosa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tuhkaluukku",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tumputtaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "turpasauna",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tussu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tussukka",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tussut",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vakipano",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vetää käteen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "viiksi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittuilla",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittuilu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittumainen",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittuuntua",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vittuuntunut",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vitun",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vitusti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vituttaa",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vitutus",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "language": "fr-CA-u-sd-caqc",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "calice",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "criss",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "crisse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "noune",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "osti",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tabarnak",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "viarge",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

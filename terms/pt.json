@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "language": "pt",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "aborto",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "amador",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ânus",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "aranha",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ariano",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "balalao",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bastardo",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bicha",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "biscate",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bissexual",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "boceta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "boob",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bosta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "braulio de borracha",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bumbum",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "burro",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cabrao",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cacete",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cagar",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "camisinha",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "caralho",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cerveja",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "chochota",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "chupar",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "clitoris",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cocaína",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "coito",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "colhoes",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "comer",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cona",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "consolo",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "corno",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "dar o rabo",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "dum raio",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "esporra",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fecal",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "filho da puta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "foda",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "foda-se",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "foder",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "frango assado",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "gozar",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "grelho",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "heroína",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "heterosexual",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "homem gay",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "homoerótico",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "homosexual",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "inferno",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "lésbica",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "lolita",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "mama",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "merda",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "paneleiro",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "passar um cheque",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pau",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "peidar",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pênis",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pinto",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "porra",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "puta",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "puta que pariu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "puta que te pariu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "queca",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "sacanagem",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "saco",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "torneira",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "transar",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vadia",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vai tomar no cu",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vai-te foder",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "veado",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "vibrador",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "xana",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "xochota",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

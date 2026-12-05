@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "baiser",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bander",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bâtard",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "bigornette",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bite",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bitte",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bloblos",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bordel",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "bourré",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "bourrée",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "brackmard",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "branlage",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "branler",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "branlette",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "branleur",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "branleuse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "brouter le cresson",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "caca",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "casse‑toi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "chatte",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "chiant",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "chiasse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "chier",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "chiottes",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "clito",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "clitoris",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "con",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "connard",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "connasse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "conne",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "couille",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "couilles",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "couillon",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "cramouille",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "cul",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "déconne",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "déconner",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "emmerdant",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "emmerder",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "emmerdeur",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "emmerdeuse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "enculé",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "enculée",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "enculeur",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "enculeurs",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "enfoiré",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "enfoirée",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "étron",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ferme ta gueule",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "fille de pute",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "fils de pute",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "folle",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "foutre",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "gerbe",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "gerber",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "gouine",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "grande folle",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "grogniasse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "gros con",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "gueule",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "jouir",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "la putain de ta mère",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "malpt",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ménage à trois",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "merde",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "merdeuse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "merdeux",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "meuf",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nègre",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "negro",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nique ta mère",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "nique ta race",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "palucher",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pédale",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pédé",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "péter",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pipi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pisser",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pouffiasse",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "pousse-crotte",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "putain",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "pute",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "ramoner",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "sac à foutre",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "sac à merde",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "salaud",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "salope",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "suce",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ta gueule",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "tanche",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tapette",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "teuch",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "tringler",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "trique",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "troncher",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "trou du cul",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "turlute",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "va te faire foutre",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "zigounette",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "zizi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Every pull request: each commit signed off (DCO), then terms/ regenerated from seed/ and the upstream lists at the
+# revisions pinned in sources.json, and the whole pack checked. Contributors never need the upstream lists.
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  dco:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Every commit is signed off by its author
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          bad=0
+          for c in $(git rev-list --no-merges "$BASE..$HEAD"); do
+            author="$(git log -1 --format='%an <%ae>' "$c")"
+            if ! git log -1 --format='%B' "$c" | grep -qiF "Signed-off-by: $author"; then
+              echo "::error::$(git log -1 --format='%h %s' "$c"): no Signed-off-by: $author"
+              bad=1
+            fi
+          done
+          exit $bad
+
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/pack.mjs fetch-upstream "$RUNNER_TEMP/upstream"
+      - run: node scripts/pack.mjs import "$RUNNER_TEMP/upstream"
+      - name: What the import changed
+        run: |
+          echo '### terms/ after the import' >> "$GITHUB_STEP_SUMMARY"
+          git diff --stat -- terms licenses >> "$GITHUB_STEP_SUMMARY" || true
+      - run: node scripts/pack.mjs check

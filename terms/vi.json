@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "ảnh nude",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ấu dâm",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ba que",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bắc kỳ",
+      "category": "hate-discrimination",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "bắc kỳ chó",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bắn cá đổi thưởng",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bán dâm",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bán súng thật",
+      "category": "weapons",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "bán tài khoản ngân hàng",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bắt cóc tống tiền",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bay lắc",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "biểu tình bạo loạn",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bình xịt hơi cay",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bò đỏ",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bố mày",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bốc họ",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bọn mọi",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bóng cười",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bóng lộ",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bú cu",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "bú lồn",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "buồi",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cá cược bóng đá",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cá độ",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cặc",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cách tự tử",
+      "category": "self-harm",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cam kết khỏi bệnh",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cần sa",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "casino online",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cave",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "cc",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "chém chết",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "chịch",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "chó đẻ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "chống phá nhà nước",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "chữa bách bệnh",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "chuyển khoản trước",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cl",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "clgt",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "clip nóng",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cmm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cmnr",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cỏ mỹ",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cờ vàng",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "cờ vàng ba sọc đỏ",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "cocaine",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "con đĩ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "con ngu",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "con óc chó",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "crack bản quyền",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đa cấp",
+      "category": "fraud-scam",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "đả đảo",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "đâm chết",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đánh bom",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đánh đề",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "dao phóng lợn",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đầu buồi",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "db",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "đb",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "dcm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đcm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đéo",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đéo mẹ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đĩ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đĩ điếm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "điếm",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "địt",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "địt mẹ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "dkm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đkm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "dmcs",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "dmm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đmm",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đồ bê đê",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đồ chó đẻ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "dở hơi",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "đồ khốn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đồ óc chó",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "đồ tàn tật",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đồ thiểu năng",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đụ",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đù má",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đụ má",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đường 9 đoạn",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đường chín đoạn",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "đường lưỡi bò",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "duy nhất",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "fake loại 1",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "gái bao",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "gái gọi",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "game bài đổi thưởng",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "giảm cân cấp tốc",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "giết cả nhà",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hack facebook",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hàng auth fake",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hàng đá",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hàng fake",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hàng nhái",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hàng nóng",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "heroin",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "hiệu quả 100%",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "kẹo ke",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ketamine",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "key lậu",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "khoe hàng",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "khốn nạn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "khựa",
+      "category": "hate-discrimination",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "khủng bố",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "kíp nổ",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "làm nhiệm vụ nhận hoa hồng",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lật đổ chính quyền",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lấy lại tiền bị lừa",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "like auth",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lô đề",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lộ hàng",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lol",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "lồn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "loz",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "lựu đạn",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ma túy",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ma túy đá",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mất dạy",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mặt lồn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mày óc chó",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "mẹ mày",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mọi rợ",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mua bán sim rác",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mua dâm",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "mua súng thật",
+      "category": "weapons",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "muốn tự tử",
+      "category": "self-harm",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nam kỳ",
+      "category": "hate-discrimination",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "nam kỳ chó",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nam sa",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "nạp tiền nhận thưởng",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ngu như bò",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "ngu như chó",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nhà cái",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nhảy cầu tự tử",
+      "category": "self-harm",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nine-dash line",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nổ hũ",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nứng",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "nước vui",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "óc chó",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "óc chó mày",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "óc lợn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "parky",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "pê đê",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "pháo nổ",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "phim đen",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "phim sex",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "phò",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "rạch tay",
+      "category": "self-harm",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "rẻ nhất",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "rep 1:1",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "replica",
+      "category": "counterfeit-ip",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "sansha",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "sex tour",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "số 1 việt nam",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "số đề",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "số một",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "sục cu",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "súc vật",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "súng hoa cải",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "súng quân dụng",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "súng tự chế",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "super fake",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tài xỉu online",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tam sa",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "tàu khựa",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tây sa",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "thần dược",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thằng bóng",
+      "category": "hate-discrimination",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thằng chó",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thằng ngu",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thằng óc chó",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "reviewed": false
+    },
+    {
+      "term": "thủ dâm",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thuê giang hồ",
+      "category": "violence-terrorism",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thuốc lắc",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thuốc nổ",
+      "category": "weapons",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "thuốc phiện",
+      "category": "drugs",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tín dụng đen",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tốt nhất",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "trai bao",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "trị dứt điểm",
+      "category": "misleading-advertising",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "tự sát",
+      "category": "self-harm",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "vãi cả lồn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vãi đái",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vãi lồn",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vay nặng lãi",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vay tiền nhanh không cần thẩm định",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vcl",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "việc nhẹ lương cao",
+      "category": "fraud-scam",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "việt tân",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vkl",
+      "category": "profanity",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "vl",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "vnf-internal-vi"
+      ],
+      "ambiguous": true
+    },
+    {
+      "term": "xoạc",
+      "category": "sexual",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    },
+    {
+      "term": "xóc đĩa online",
+      "category": "gambling",
+      "severity": 3,
+      "sources": [
+        "vnf-internal-vi"
+      ]
+    }
+  ]
+}

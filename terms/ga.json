@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "language": "ga",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "ainnis ort",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "amadán",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "balbhán",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "bastún",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "bod",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "cac",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "damnú ort",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "dún do chlab",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "eejit",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "feck",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "feckin",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "gobshite",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "lúdramán",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "muc",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "píosa cac",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "póg mo thóin",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    }
+  ]
+}

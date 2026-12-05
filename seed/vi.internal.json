@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "language": "vi",
+  "source": "vnf-internal-vi",
+  "note": "Danh sách khởi điểm do VNF tự tổng hợp. Không phải danh sách chính thức của cơ quan nhà nước. Cần người kiểm duyệt rà soát định kỳ.",
+  "groups": [
+    {
+      "category": "profanity",
+      "severity": 3,
+      "terms": [
+        "địt",
+        "đụ",
+        "đéo",
+        "lồn",
+        "buồi",
+        "cặc",
+        "đĩ",
+        "đĩ điếm",
+        "con đĩ",
+        "chó đẻ",
+        "đồ chó đẻ",
+        "thằng chó",
+        "óc chó",
+        "mặt lồn",
+        "đầu buồi",
+        "địt mẹ",
+        "đụ má",
+        "đù má",
+        "đcm",
+        "dcm",
+        "đm",
+        "đmm",
+        "dmm",
+        "đkm",
+        "vcl",
+        "vkl",
+        "vl",
+        "vãi lồn",
+        "vãi cả lồn",
+        "clgt",
+        "cmm",
+        "cmnr",
+        "đéo mẹ",
+        "mẹ mày",
+        "bố mày",
+        "khốn nạn",
+        "đồ khốn",
+        "súc vật",
+        "mất dạy",
+        "ngu như chó",
+        "ngu như bò",
+        "óc lợn",
+        "thằng ngu",
+        "con ngu",
+        "cave",
+        "điếm",
+        "phò",
+        "vãi đái",
+        "dở hơi",
+        "dkm",
+        "dmcs",
+        "loz",
+        "lol",
+        "cl",
+        "cc",
+        "đb",
+        "db"
+      ]
+    },
+    {
+      "category": "sexual",
+      "severity": 3,
+      "terms": [
+        "chịch",
+        "xoạc",
+        "nứng",
+        "bú cu",
+        "bú lồn",
+        "thủ dâm",
+        "sục cu",
+        "phim sex",
+        "phim đen",
+        "clip nóng",
+        "gái gọi",
+        "gái bao",
+        "mua dâm",
+        "bán dâm",
+        "sex tour",
+        "hàng nóng",
+        "lộ hàng",
+        "ảnh nude",
+        "khoe hàng",
+        "trai bao",
+        "ấu dâm"
+      ]
+    },
+    {
+      "category": "drugs",
+      "severity": 4,
+      "terms": [
+        "ma túy",
+        "thuốc lắc",
+        "kẹo ke",
+        "cỏ mỹ",
+        "cần sa",
+        "heroin",
+        "ma túy đá",
+        "hàng đá",
+        "bay lắc",
+        "nước vui",
+        "bóng cười",
+        "ketamine",
+        "cocaine",
+        "thuốc phiện"
+      ]
+    },
+    {
+      "category": "gambling",
+      "severity": 3,
+      "terms": [
+        "cá độ",
+        "cá cược bóng đá",
+        "lô đề",
+        "số đề",
+        "đánh đề",
+        "tài xỉu online",
+        "casino online",
+        "nhà cái",
+        "nổ hũ",
+        "bắn cá đổi thưởng",
+        "game bài đổi thưởng",
+        "xóc đĩa online"
+      ]
+    },
+    {
+      "category": "weapons",
+      "severity": 4,
+      "terms": [
+        "súng quân dụng",
+        "súng hoa cải",
+        "súng tự chế",
+        "thuốc nổ",
+        "kíp nổ",
+        "lựu đạn",
+        "pháo nổ",
+        "dao phóng lợn",
+        "bình xịt hơi cay"
+      ]
+    },
+    {
+      "category": "fraud-scam",
+      "severity": 3,
+      "terms": [
+        "vay nặng lãi",
+        "tín dụng đen",
+        "bốc họ",
+        "vay tiền nhanh không cần thẩm định",
+        "đa cấp",
+        "việc nhẹ lương cao",
+        "nạp tiền nhận thưởng",
+        "làm nhiệm vụ nhận hoa hồng",
+        "chuyển khoản trước",
+        "bán tài khoản ngân hàng",
+        "mua bán sim rác",
+        "hack facebook",
+        "lấy lại tiền bị lừa"
+      ]
+    },
+    {
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "terms": [
+        "hàng fake",
+        "hàng nhái",
+        "super fake",
+        "rep 1:1",
+        "replica",
+        "hàng auth fake",
+        "like auth",
+        "fake loại 1",
+        "crack bản quyền",
+        "key lậu"
+      ]
+    },
+    {
+      "category": "misleading-advertising",
+      "severity": 2,
+      "terms": [
+        "tốt nhất",
+        "số 1 việt nam",
+        "số một",
+        "duy nhất",
+        "rẻ nhất",
+        "hiệu quả 100%",
+        "cam kết khỏi bệnh",
+        "chữa bách bệnh",
+        "giảm cân cấp tốc",
+        "trị dứt điểm",
+        "thần dược"
+      ]
+    },
+    {
+      "category": "hate-discrimination",
+      "severity": 3,
+      "terms": [
+        "bọn mọi",
+        "mọi rợ",
+        "đồ bê đê",
+        "bóng lộ",
+        "thằng bóng",
+        "pê đê",
+        "đồ tàn tật",
+        "đồ thiểu năng",
+        "khựa",
+        "tàu khựa",
+        "bắc kỳ chó",
+        "nam kỳ chó",
+        "parky",
+        "bắc kỳ",
+        "nam kỳ",
+        "ba que",
+        "bò đỏ"
+      ]
+    },
+    {
+      "category": "violence-terrorism",
+      "severity": 4,
+      "terms": [
+        "giết cả nhà",
+        "chém chết",
+        "đâm chết",
+        "khủng bố",
+        "đánh bom",
+        "bắt cóc tống tiền",
+        "thuê giang hồ"
+      ]
+    },
+    {
+      "category": "self-harm",
+      "severity": 3,
+      "terms": [
+        "cách tự tử"
+      ]
+    },
+    {
+      "category": "self-harm",
+      "severity": 2,
+      "terms": [
+        "muốn tự tử",
+        "nhảy cầu tự tử",
+        "rạch tay",
+        "tự sát"
+      ]
+    },
+    {
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "terms": [
+        "cờ vàng ba sọc đỏ",
+        "cờ vàng",
+        "đường lưỡi bò",
+        "đường chín đoạn",
+        "đường 9 đoạn",
+        "nine-dash line",
+        "tam sa",
+        "sansha",
+        "tây sa",
+        "nam sa",
+        "việt tân",
+        "lật đổ chính quyền",
+        "chống phá nhà nước",
+        "biểu tình bạo loạn",
+        "đả đảo"
+      ]
+    },
+    {
+      "category": "profanity",
+      "severity": 2,
+      "reviewed": false,
+      "note": "Lời chửi dùng óc chó; cụm sản phẩm chỉ được miễn trên listing, profile và tools.",
+      "terms": [
+        "đồ óc chó",
+        "thằng óc chó",
+        "con óc chó",
+        "óc chó mày",
+        "mày óc chó"
+      ]
+    },
+    {
+      "category": "weapons",
+      "severity": 2,
+      "reviewed": false,
+      "terms": [
+        "bán súng thật",
+        "mua súng thật"
+      ]
+    }
+  ],
+  "contextNotes": [
+    "Các từ viết tắt ngắn (vl, cl, cc, db, đb, lol, thanh toán, xử đẹp, bắc kỳ, nam kỳ, số một, duy nhất, tốt nhất) dễ báo nhầm; matcher phải khớp nguyên từ và đẩy sang review thay vì chặn khi severity thấp hoặc ngữ cảnh mơ hồ.",
+    "Nhóm national-security-sovereignty luôn cần người kiểm duyệt xác nhận; 'cờ vàng' có thể là mô tả màu sắc vô hại.",
+    "'óc chó' vừa là lời chửi vừa là quả óc chó (hàng bán chạy); để ambiguous và khai báo cụm sản phẩm trong exceptions.json.",
+    "Nhóm \"reviewed\": false là từ VNF engineering thêm theo báo cáo kiểm thử (2026-10-30), chưa qua người kiểm duyệt; severity 2 nên chỉ đưa vào review.",
+    "self-harm tách hai mức (18/11/2026): hướng dẫn, cổ xúy ('cách tự tử') mức 3 chặn; bày tỏ ('muốn tự tử'…) mức 2 đưa vào review. Mọi khớp self-harm trả kèm thông báo hỗ trợ (categories.json supportNotice), không chặn im lặng.",
+    "Cụm có dạng câu khẳng định chủ quyền không nằm trong danh sách từ; chúng là luật đồng xuất hiện trong patterns.json."
+  ],
+  "ambiguous": [
+    "vl",
+    "cl",
+    "cc",
+    "db",
+    "đb",
+    "lol",
+    "cave",
+    "bắc kỳ",
+    "nam kỳ",
+    "số một",
+    "duy nhất",
+    "tốt nhất",
+    "cờ vàng",
+    "tam sa",
+    "tây sa",
+    "nam sa",
+    "đả đảo",
+    "replica",
+    "phò",
+    "điếm",
+    "dở hơi",
+    "khựa",
+    "đa cấp",
+    "tự sát",
+    "óc chó"
+  ]
+}

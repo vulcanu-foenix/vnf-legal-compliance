@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 2,
+  "note": "Đối chiếu ngày 18/11/2026 (legal-bases-review-2026-11-18); cả 27 căn cứ đối chiếu toàn văn Công báo ngày 26/11/2026 (verifiedOn, gazette). kind: prohibition (nội dung bị cấm), obligation (nghĩa vụ của nền tảng), sanction (xử phạt). status: in-force, partially-repealed, repealed. verified=true chỉ khi đã đọc văn bản chính thức. Chỉ một prohibition verified và in-force mới làm quyết định thành 'legal-basis'; mọi trường hợp khác là 'policy-signal'. Không phải tư vấn pháp lý.",
+  "legalBases": [
+    {
+      "id": "lanm-2025-d7",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật An ninh mạng 2025 (116/2025/QH15)",
+      "article": "Điều 7 (khoản 1 a–d; khoản 2 a, b, c, d, đ, e, g, h, i)",
+      "summary": "Hành vi bị nghiêm cấm: đăng tải, phát tán thông tin chống Nhà nước, xuyên tạc lịch sử, xúc phạm tôn giáo, phân biệt giới và chủng tộc, bịa đặt, xâm phạm danh dự, thông tin sai sự thật về sản phẩm, hàng hóa (khoản 1); kích động bạo lực, văn hóa phẩm đồi trụy, lừa đảo, đánh bạc, mua bán hàng cấm, xâm phạm sở hữu trí tuệ, giả mạo thẻ và tài khoản, deepfake bằng AI, mua bán dữ liệu cá nhân, xúi giục vi phạm (khoản 2).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "supersedes": [
+        "lanm-2018-d8"
+      ],
+      "note": "Đối chiếu bản Công báo: khoản 2 có điểm a–k, bộ trích a–i (điểm k là quy định chung). Hiệu lực 01/07/2026 (Điều 44 khoản 1); Luật 2018 hết hiệu lực cùng ngày (Điều 44 khoản 2). Tương ứng với Điều 8 Luật 2018 là so sánh nội dung của bộ; Luật không có bảng chuyển đổi."
+    },
+    {
+      "id": "lanm-2025-d13",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật An ninh mạng 2025 (116/2025/QH15)",
+      "article": "Điều 13 (khoản 1 a–e; khoản 2 b, c; khoản 3 a–h; khoản 4 c, d, đ, g, h)",
+      "summary": "Thông tin và hành vi xâm phạm an ninh quốc gia, trật tự, an toàn xã hội: chống Nhà nước, kích động bạo loạn, xúc phạm quốc kỳ (khoản 1 a–đ); bản đồ, biên giới, chủ quyền sai lệch (khoản 1 e); kích động hận thù, kỳ thị dân tộc, tôn giáo (khoản 2 b, c); tẩy chay, mạo danh, làm nhái nhãn hiệu, xúc phạm danh dự (khoản 3); đánh bạc, vi phạm sở hữu trí tuệ, giả mạo, vũ khí, ma túy, hàng cấm, văn hóa phẩm đồi trụy, hàng giả (khoản 4).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "supersedes": [
+        "lanm-2018-d16"
+      ],
+      "note": "Đối chiếu bản Công báo: khoản 1 a–e, khoản 2 a–g, khoản 3 a–h, khoản 4 a–k. Thay phần nội dung của Điều 16 Luật 2018. Điều 16 Luật 2025 là điều khác (trẻ em)."
+    },
+    {
+      "id": "lanm-2025-d14-d25",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Luật An ninh mạng 2025 (116/2025/QH15)",
+      "article": "Điều 14 khoản 1; Điều 25 khoản 2 a, b, d và khoản 3",
+      "summary": "Doanh nghiệp triển khai biện pháp phòng ngừa, phát hiện, ngăn chặn, gỡ bỏ thông tin thuộc Điều 13 khoản 1–3 (Điều 14). Gỡ hoặc chặn khi có yêu cầu trong 24 giờ (6 giờ nếu khẩn cấp), cung cấp thông tin người dùng trong 24 giờ (3 giờ nếu khẩn cấp), lưu nhật ký hệ thống, lưu dữ liệu tại Việt Nam (Điều 25).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "supersedes": [
+        "lanm-2018-d16"
+      ],
+      "note": "Đối chiếu bản Công báo: thời hạn 24 giờ (6 giờ khẩn cấp) để chặn, xóa và 24 giờ (3 giờ khẩn cấp) để cung cấp thông tin có ngay trong Luật (Điều 25 khoản 2 a, b). Thời gian lưu nhật ký và dữ liệu: Luật ghi 'theo quy định của pháp luật', không ghi số (Điều 25 khoản 4: Chính phủ quy định chi tiết)."
+    },
+    {
+      "id": "lanm-2025-d16",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Luật An ninh mạng 2025 (116/2025/QH15)",
+      "article": "Điều 16 khoản 3 a–đ",
+      "summary": "Phòng, chống xâm hại trẻ em trên không gian mạng: doanh nghiệp kiểm soát nội dung, ngăn chia sẻ và xóa nội dung gây nguy hại hoặc xâm hại trẻ em, xây dựng hệ thống kỹ thuật ngăn chặn, kịp thời thông báo cho lực lượng chuyên trách Bộ Công an.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "note": "Đối chiếu bản Công báo: khoản 3 điểm a–đ. Gắn cho nhóm sexual, shock, self-harm khi người dùng có thể là trẻ em."
+    },
+    {
+      "id": "nd-327-2026",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Nghị định 327/2026/NĐ-CP",
+      "article": "Điều 5 khoản 1; Điều 10 khoản 7; Điều 14 khoản 2",
+      "summary": "Phòng ngừa, xử lý thông tin và hành vi xâm phạm an ninh quốc gia, trật tự, an toàn xã hội trên không gian mạng; thời hạn gỡ 24 giờ (6 giờ khẩn cấp); đầu mối liên hệ 24/24.",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-327-2026-nd-cp-470332.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 327/2026/NĐ-CP",
+          "issue": "496",
+          "url": "https://congbao.chinhphu.vn/cong-bao/496-47435.htm"
+        }
+      ],
+      "effectiveFrom": "2026-08-19",
+      "note": "Đối chiếu bản Công báo: thời hạn gỡ 24 giờ, khẩn cấp 06 giờ (Điều 10 khoản 7); đầu mối thường trực 24/24 (Điều 14 khoản 2); hiệu lực 19/08/2026 (Điều 15). Số khoản của Điều 10 đếm theo thứ tự trong bản DOCX (văn bản đánh số tự động)."
+    },
+    {
+      "id": "nd-147-2024",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Nghị định 147/2024/NĐ-CP (sửa đổi một phần bởi NĐ 116/2026/NĐ-CP)",
+      "article": "Điều 21 khoản 6; Điều 23 khoản 3 b; Điều 27 khoản 2 a–b, khoản 3 c–d; Điều 28 khoản 1–2; Điều 35 khoản 5, 8; Điều 79–80",
+      "summary": "Mạng xã hội phải có cơ chế cảnh báo và công cụ lọc khi người dùng đăng nội dung vi phạm (Điều 27 khoản 3 d), lưu thông tin tài khoản, địa chỉ IP, nhật ký tối thiểu 2 năm (Điều 27 khoản 2), gỡ nội dung vi phạm trong 24 giờ kể từ khi phát hiện (Điều 35 khoản 5), xử lý khiếu nại trong 48 giờ (Điều 35 khoản 8).",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2024-nd-cp-43155.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-18",
+      "effectiveFrom": "2024-12-25",
+      "note": "Đối chiếu từ PDF Công báo. Là nghĩa vụ của nền tảng, không phải điều cấm nội dung, nên không làm một quyết định thành 'legal-basis'. NĐ 147 vẫn dẫn 'Điều 8 Luật An ninh mạng' (Luật 2018, nay Điều 7 Luật 2025). NĐ 116/2026 sửa phần thủ tục; có chạm điều nội dung hay không: cần kiểm tra lại."
+    },
+    {
+      "id": "lqc-2012-d8",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Quảng cáo 16/2012/QH13 (sửa đổi bởi Luật 75/2025/QH15)",
+      "article": "Điều 7; Điều 8 khoản 1, 2, 3, 5, 6, 7, 9, 10, 11, 12",
+      "summary": "Sản phẩm, hàng hóa, dịch vụ cấm quảng cáo (Điều 7) và hành vi bị cấm trong quảng cáo (Điều 8). Từ 01/01/2026: khoản 3 là 'trái với truyền thống lịch sử, văn hóa, đạo đức xã hội'; khoản 10 chỉ cấm so sánh khi không có tài liệu hợp pháp; khoản 13 (xâm phạm sở hữu trí tuệ) bị bãi bỏ.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-75-2025-qh15-45566.htm",
+      "relatedUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-16-2012-qh13-3433.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 16/2012/QH13",
+          "issue": "481 + 482",
+          "date": "2012-08-06",
+          "url": "https://congbao.chinhphu.vn/cong-bao/481-482-16462.htm"
+        },
+        {
+          "document": "Luật 75/2025/QH15",
+          "issue": "967 + 968",
+          "date": "2025-07-24",
+          "url": "https://congbao.chinhphu.vn/cong-bao/967-968-45558.htm"
+        }
+      ],
+      "effectiveFrom": "2026-01-01",
+      "note": "Đối chiếu bản Công báo của Luật 16/2012 và Luật 75/2025: Điều 7 (8 khoản) không sửa; Điều 8 khoản 3, 10 sửa bởi Luật 75 Điều 1 khoản 4, khoản 13 bãi bỏ bởi Điều 1 khoản 25, từ 01/01/2026. Không có khoản 'sai lệch bản đồ chủ quyền'; gần nhất là khoản 2. Không dùng cho counterfeit-ip vì khoản 13 đã bỏ."
+    },
+    {
+      "id": "ltmdt-2025-d6",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Thương mại điện tử 122/2025/QH15",
+      "article": "Điều 6 khoản 1–2; Điều 5 khoản 4; Điều 39 khoản 1",
+      "summary": "Cấm lừa đảo, lừa dối trên nền tảng (khoản 1); kinh doanh dịch vụ trái phép, hàng cấm, hàng giả, hàng xâm phạm sở hữu trí tuệ, hàng nhập lậu, không rõ nguồn gốc, quá hạn và hàng vi phạm quy định về chất lượng (khoản 2).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-122-2025-qh15-468683.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 122/2025/QH15",
+          "issue": "41",
+          "url": "https://congbao.chinhphu.vn/cong-bao/41-46939.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "milestones": [
+        {
+          "date": "2027-06-30",
+          "what": "Luật 122/2025 Điều 41 khoản 1: hồ sơ thương mại điện tử theo NĐ 52/2013 hết giá trị"
+        }
+      ],
+      "supersedes": [
+        "nd-52-2013-85-2021"
+      ],
+      "note": "Đối chiếu bản Công báo: Điều 6 có đúng 2 khoản. Điều 5 khoản 4: nền tảng trung gian là bên thứ ba cung cấp thông tin theo pháp luật bảo vệ người tiêu dùng; Điều 39 khoản 1: các hình thức xử lý vi phạm."
+    },
+    {
+      "id": "nd-248-2026",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Nghị định 248/2026/NĐ-CP",
+      "article": "Điều 17 khoản 1 c–d; Điều 18 khoản 1 a, d và khoản 2 e; Điều 52 khoản 2–3; Điều 53",
+      "summary": "Hướng dẫn Luật TMĐT: rà soát, gỡ thông tin vi phạm trong 24 giờ khi có yêu cầu, cập nhật từ khóa lọc, xác thực người bán, kiểm duyệt tin đăng trước khi hiển thị. NĐ 52/2013 và NĐ 85/2021 hết hiệu lực từ 01/7/2026 (Điều 52 khoản 3), trừ chuyển tiếp ở Điều 53.",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-248-2026-nd-cp-469983.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 248/2026/NĐ-CP",
+          "issue": "407",
+          "url": "https://congbao.chinhphu.vn/cong-bao/407-47330.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "what": "NĐ 248/2026 Điều 52 khoản 2: xác thực điện tử danh tính người bán và người livestream bán hàng"
+        },
+        {
+          "date": "2027-06-30",
+          "what": "NĐ 248/2026 Điều 53: hết thời gian chuyển tiếp cho nền tảng đã đăng ký theo NĐ 52/2013"
+        }
+      ],
+      "supersedes": [
+        "nd-52-2013-85-2021"
+      ],
+      "note": "Đối chiếu bản Công báo: gỡ thông tin vi phạm trong 24 giờ khi có yêu cầu (Điều 17 khoản 1 c), lọc theo từ khóa cơ quan nhà nước khuyến cáo (d); xác thực người bán, kiểm duyệt tin đăng (Điều 18 khoản 1 a, d), tạm ngừng tài khoản người bán trong 24 giờ (khoản 2 e)."
+    },
+    {
+      "id": "lbvqlntd-2023",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15",
+      "article": "Điều 10 khoản 1 a, h, l, m; Điều 15–22; Điều 25; Điều 39–40",
+      "summary": "Hành vi bị cấm với tổ chức, cá nhân kinh doanh: lừa dối hoặc gây nhầm lẫn bằng thông tin sai, không công khai quảng cáo có tài trợ của người ảnh hưởng, điều khoản bị cấm trong hợp đồng mẫu, xử lý thông tin người tiêu dùng trái luật; giao dịch trên không gian mạng.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-19-2023-qh15-39843.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 19/2023/QH15",
+          "issue": "865 + 866",
+          "date": "2023-07-30",
+          "url": "https://congbao.chinhphu.vn/cong-bao/865-866-39839.htm"
+        }
+      ],
+      "effectiveFrom": "2024-07-01",
+      "note": "Đối chiếu bản Công báo. Luật An ninh mạng 2025 Điều 43 khoản 2 chỉ thay cụm từ ở Điều 15, 16, 19 ('an toàn thông tin' thành 'an ninh mạng')."
+    },
+    {
+      "id": "nd-174-2026-d93",
+      "kind": "sanction",
+      "status": "in-force",
+      "instrument": "Nghị định 174/2026/NĐ-CP",
+      "article": "Điều 93 khoản 2, 3, 5; Điều 4 khoản 3; Điều 117 khoản 2",
+      "summary": "Xử phạt về thông tin trên mạng: chia sẻ liên kết đến nội dung vi phạm, tin giả (khoản 2, 20–30 triệu đồng); bản đồ sai, hàng cấm, website giả, tác phẩm xâm phạm, nội dung dâm ô, bạo lực (khoản 3, 30–40 triệu đồng); khắc phục: gỡ liên kết, thu hồi tên miền, gỡ ứng dụng.",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 174/2026/NĐ-CP",
+          "issue": "308",
+          "url": "https://congbao.chinhphu.vn/cong-bao/308-47227.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "supersedes": [
+        "nd-15-2020-14-2022"
+      ],
+      "note": "Đối chiếu bản Công báo. Mức phạt là của tổ chức; cá nhân bằng 1/2 (Điều 4 khoản 3). Khoản 5: buộc gỡ đường dẫn, thu hồi tên miền, gỡ ứng dụng."
+    },
+    {
+      "id": "nd-330-2026",
+      "kind": "sanction",
+      "status": "in-force",
+      "instrument": "Nghị định 330/2026/NĐ-CP",
+      "article": "Điều 50, 54, 56; Điều 7 khoản 1; Điều 1 khoản 3",
+      "summary": "Xử phạt về an ninh mạng và dữ liệu cá nhân: công khai dữ liệu cá nhân trái quy định (Điều 50: 20–30 hoặc 30–50 triệu đồng), vi phạm về thông báo vi phạm (Điều 54: 10–80 triệu đồng; chậm hơn 72 giờ: 40–60 triệu đồng), chuyển dữ liệu xuyên biên giới không có hồ sơ đánh giá tác động (Điều 56 khoản 1: 30–50 triệu đồng; khoản 3: 1–5% doanh thu tại Việt Nam).",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-330-2026-nd-cp-470339.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 330/2026/NĐ-CP",
+          "issue": "498",
+          "url": "https://congbao.chinhphu.vn/cong-bao/498-47437.htm"
+        }
+      ],
+      "effectiveFrom": "2026-08-19",
+      "note": "Đối chiếu bản Công báo. Mức phạt là của tổ chức; cá nhân bằng 1/2 (Điều 7 khoản 1). Quan hệ với NĐ 174/2026: hành vi thuộc cả hai nghị định thì áp dụng NĐ 330 nếu thuộc lĩnh vực an ninh mạng, bảo vệ dữ liệu cá nhân (Điều 1 khoản 3). Điều 9–12 (xử phạt thông tin trên không gian mạng) có thể làm căn cứ cho các nhóm nội dung; chưa thêm."
+    },
+    {
+      "id": "bvdlcn-2025",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15",
+      "article": "Điều 3 khoản 2–3; Điều 7 khoản 4, 6, 7; Điều 8; Điều 9; Điều 14; Điều 16; Điều 19; Điều 20; Điều 21; Điều 23; Điều 37; Điều 38 khoản 2–3",
+      "summary": "Nguyên tắc đúng mục đích, lưu trữ phù hợp mục đích; cấm xử lý trái luật, mua bán, chiếm đoạt dữ liệu cá nhân; công khai có điều kiện (Điều 16); chuyển dữ liệu ra nước ngoài phải lập hồ sơ đánh giá tác động trong 60 ngày (Điều 20); thông báo vi phạm trong 72 giờ (Điều 23); phạt tối đa 5% doanh thu năm trước khi chuyển dữ liệu trái luật (Điều 8 khoản 4).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 91/2025/QH15",
+          "issue": "971 + 972",
+          "date": "2025-07-24",
+          "url": "https://congbao.chinhphu.vn/cong-bao/971-972-45574.htm"
+        }
+      ],
+      "effectiveFrom": "2026-01-01",
+      "supersedes": [
+        "nd-13-2023"
+      ],
+      "note": "Đối chiếu bản Công báo. Điều 38 khoản 2–3: doanh nghiệp nhỏ, khởi nghiệp được chọn không thực hiện Điều 21, 22 và khoản 2 Điều 33 trong 5 năm; hộ kinh doanh, doanh nghiệp siêu nhỏ không phải thực hiện, trừ khi xử lý dữ liệu nhạy cảm hoặc dữ liệu của số lượng lớn người."
+    },
+    {
+      "id": "nd-356-2025",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Nghị định 356/2025/NĐ-CP",
+      "article": "Điều 3 (dữ liệu cơ bản); Điều 4 (dữ liệu nhạy cảm); Điều 17–18; Điều 19; Điều 41; Điều 42 khoản 2",
+      "summary": "Số điện thoại, số định danh cá nhân là dữ liệu cơ bản (Điều 3 khoản 7). Ảnh thẻ căn cước, thông tin thẻ ngân hàng, dữ liệu theo dõi hành vi trên mạng xã hội, quan điểm chính trị, tôn giáo là dữ liệu nhạy cảm (Điều 4 khoản 1); xử lý dữ liệu nhạy cảm phải có phân quyền giới hạn truy cập và biện pháp bảo mật (Điều 4 khoản 2).",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 356/2025/NĐ-CP",
+          "issue": "18",
+          "url": "https://congbao.chinhphu.vn/cong-bao/18-46924.htm"
+        }
+      ],
+      "effectiveFrom": "2026-01-01",
+      "supersedes": [
+        "nd-13-2023"
+      ],
+      "note": "Đối chiếu bản Công báo. Điều 42 khoản 2 bãi bỏ NĐ 13/2023 từ 01/01/2026."
+    },
+    {
+      "id": "shtt-131-2025",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Sở hữu trí tuệ 50/2005/QH11 (sửa đổi bởi Luật 131/2025/QH15)",
+      "article": "Điều 28; Điều 129 khoản 1; Điều 211 khoản 1 b; Điều 213",
+      "summary": "Hành vi xâm phạm quyền tác giả (Điều 28); dùng dấu hiệu trùng hoặc tương tự nhãn hiệu được bảo hộ (Điều 129 khoản 1); sản xuất, buôn bán hàng hóa giả mạo về sở hữu trí tuệ bị xử phạt (Điều 211 khoản 1 b); hàng giả mạo nhãn hiệu, hàng sao chép lậu (Điều 213). Căn cứ cho nhóm counterfeit-ip thay Luật Quảng cáo Điều 8 khoản 13 đã bãi bỏ.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-131-2025-qh15-468691.htm",
+      "relatedUrl": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-469197.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 131/2025/QH15",
+          "issue": "40",
+          "url": "https://congbao.chinhphu.vn/cong-bao/40-46938.htm"
+        },
+        {
+          "document": "67/VBHN-VPQH (hợp nhất Luật Sở hữu trí tuệ)",
+          "issue": "197",
+          "url": "https://congbao.chinhphu.vn/cong-bao/197-47113.htm"
+        }
+      ],
+      "effectiveFrom": "2026-04-01",
+      "note": "Đọc trong văn bản hợp nhất 67/VBHN-VPQH (23/03/2026), đã gồm Luật 131/2025 (hiệu lực 01/04/2026). Số điều chọn từ văn bản: nên xem lại. Điều 198b (trách nhiệm của dịch vụ trung gian, nền tảng số) có thể làm căn cứ nghĩa vụ; chưa thêm."
+    },
+    {
+      "id": "blhs-2015",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Bộ luật Hình sự 100/2015/QH13 (sửa đổi, bổ sung)",
+      "article": "Điều 131; Điều 321; Điều 322; Điều 113, 299, 300 (khủng bố)",
+      "summary": "Căn cứ hình sự cho các nhóm self-harm, gambling, violence-terrorism. Bộ lọc chỉ phát hiện tín hiệu, không xác định tội phạm.",
+      "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-135-vbhn-vpqh-46165.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "135/VBHN-VPQH (hợp nhất Bộ luật Hình sự)",
+          "issue": "1351–1358",
+          "url": "https://congbao.chinhphu.vn/cong-bao/1351-1352-46162.htm"
+        }
+      ],
+      "note": "Đọc trong văn bản hợp nhất 135/VBHN-VPQH (05/09/2025), gồm Luật 12/2017, 59/2024 và 86/2025; chưa thấy sửa đổi sau đó trên Công báo. Bộ lọc chỉ phát hiện tín hiệu, không xác định có tội phạm."
+    },
+    {
+      "id": "lpcmt-2025",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Phòng, chống ma túy 120/2025/QH15",
+      "article": "Điều 5 khoản 2, 6, 10",
+      "summary": "Các hành vi bị nghiêm cấm: mua bán, vận chuyển trái phép chất ma túy (khoản 2); phương tiện, dụng cụ sản xuất, sử dụng ma túy (khoản 6); hướng dẫn sản xuất, sử dụng, quảng cáo, tiếp thị chất ma túy (khoản 10). Từ đơn lẻ là tín hiệu, cụm mua bán mới là hành vi.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-120-2025-qh15-468574.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 120/2025/QH15",
+          "issue": "36",
+          "url": "https://congbao.chinhphu.vn/cong-bao/36-46934.htm"
+        }
+      ],
+      "effectiveFrom": "2026-07-01",
+      "supersedes": [
+        "lpcmt-2021"
+      ],
+      "note": "Hiệu lực 01/07/2026 (Điều 55 khoản 1). Trang Công báo ghi ngày hiệu lực 07/01/2026; chính văn bản ghi 01/07/2026."
+    },
+    {
+      "id": "lpcmt-2021",
+      "kind": "prohibition",
+      "status": "repealed",
+      "instrument": "Luật Phòng, chống ma túy 73/2021/QH14",
+      "article": "Điều 5 (Luật 73/2021, sửa đổi bởi Luật 81/2025)",
+      "summary": "Các hành vi bị nghiêm cấm (Điều 5, 11 khoản). Hết hiệu lực từ 01/07/2026 (Luật 120/2025/QH15 Điều 55 khoản 2).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-120-2025-qh15-468574.htm",
+      "relatedUrl": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2021-qh14-33659.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 120/2025/QH15",
+          "issue": "36",
+          "url": "https://congbao.chinhphu.vn/cong-bao/36-46934.htm"
+        },
+        {
+          "document": "Luật 73/2021/QH14",
+          "issue": "567 + 568",
+          "url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm"
+        }
+      ],
+      "supersededBy": [
+        "lpcmt-2025"
+      ],
+      "note": "Không dùng làm căn cứ. Nhóm drugs trích lpcmt-2025."
+    },
+    {
+      "id": "lqlsdvk-2024",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ 42/2024/QH15",
+      "article": "Điều 4 khoản 2, 3, 9, 13",
+      "summary": "Cấm chế tạo, mua bán, tàng trữ, sử dụng trái phép vũ khí, vật liệu nổ, công cụ hỗ trợ (khoản 2), súng săn (khoản 3); trao đổi, tặng, cho, mượn, thuê (khoản 9); hướng dẫn, huấn luyện chế tạo, sử dụng (khoản 13).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-42-2024-qh15-42587.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 42/2024/QH15",
+          "issue": "989 + 990",
+          "url": "https://congbao.chinhphu.vn/cong-bao/989-990-42585.htm"
+        }
+      ],
+      "effectiveFrom": "2025-01-01",
+      "note": "Đối chiếu bản Công báo: Điều 4 có 16 khoản; chưa thấy văn bản sửa đổi."
+    },
+    {
+      "id": "lpckb-2013",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Phòng, chống khủng bố 28/2013/QH13",
+      "article": "Điều 6 khoản 1, 4; Điều 3 khoản 1 c, d và khoản 2",
+      "summary": "Cấm khủng bố và tài trợ khủng bố (Điều 6 khoản 1), gồm hướng dẫn chế tạo, sử dụng vũ khí và tuyên truyền, lôi kéo, xúi giục (Điều 3 khoản 1 c, d); cố ý lan truyền thông tin giả về khủng bố (Điều 6 khoản 4).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2013-qh13-4761/3251.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 28/2013/QH13",
+          "issue": "403 + 404",
+          "url": "https://congbao.chinhphu.vn/cong-bao/403-404-6352.htm"
+        }
+      ],
+      "effectiveFrom": "2013-10-01",
+      "note": "Đối chiếu bản Công báo; chưa thấy văn bản sửa đổi từ 2021."
+    },
+    {
+      "id": "lnkt-2010",
+      "kind": "prohibition",
+      "status": "in-force",
+      "instrument": "Luật Người khuyết tật 51/2010/QH12",
+      "article": "Điều 14 khoản 1–2",
+      "summary": "Cấm kỳ thị, phân biệt đối xử người khuyết tật (khoản 1); xâm phạm thân thể, nhân phẩm, danh dự, tài sản của người khuyết tật (khoản 2).",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-51-2010-qh12-3086/1275.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 51/2010/QH12",
+          "issue": "570 + 571",
+          "url": "https://congbao.chinhphu.vn/cong-bao/570-571-3084.htm"
+        }
+      ],
+      "effectiveFrom": "2011-01-01",
+      "note": "Đối chiếu bản Công báo; chưa thấy văn bản thay thế từ 2021."
+    },
+    {
+      "id": "intl-eu-dsa",
+      "kind": "obligation",
+      "status": "in-force",
+      "instrument": "Regulation (EU) 2022/2065 (Digital Services Act)",
+      "article": "Art. 16 (notice and action); Art. 17 (statement of reasons); Art. 20 (internal complaint handling, online platforms only)",
+      "summary": "Art. 16 và 17 áp dụng cho nhà cung cấp dịch vụ lưu trữ; Art. 20 (khiếu nại nội bộ, ít nhất 6 tháng sau quyết định) chỉ cho nền tảng trực tuyến; doanh nghiệp siêu nhỏ và nhỏ được miễn nhóm nghĩa vụ của nền tảng (Art. 19), trừ Art. 24(3). Chỉ áp dụng khi phục vụ người dùng ở EU (Art. 2(1)).",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Regulation (EU) 2022/2065",
+          "issue": "OJ L 277",
+          "date": "2022-10-27",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+        }
+      ],
+      "note": "Đối chiếu bản Official Journal (OJ L 277, 27.10.2022) từ Publications Office (celex 32022R2065); EUR-Lex không cho đọc tự động."
+    },
+    {
+      "id": "lanm-2018-d8",
+      "kind": "prohibition",
+      "status": "repealed",
+      "instrument": "Luật An ninh mạng 2018 (24/2018/QH14)",
+      "article": "Điều 8",
+      "summary": "Hành vi bị nghiêm cấm. Hết hiệu lực từ 01/7/2026 (Luật 116/2025/QH15 Điều 44 khoản 2). NĐ 147/2024 vẫn dẫn điều này.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "relatedUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-24-2018-qh14-26894.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 24/2018/QH14",
+          "issue": "775 + 776",
+          "url": "https://congbao.chinhphu.vn/cong-bao/775-776-26890.htm"
+        },
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "supersededBy": [
+        "lanm-2025-d7"
+      ],
+      "note": "Không dùng làm căn cứ. Điều 8 Luật 24/2018 có 6 khoản; hết hiệu lực từ 01/07/2026 (Luật 116/2025 Điều 44 khoản 2). Khi trích NĐ 147: 'Điều 8 Luật ANM 2018 (nay Điều 7 Luật ANM 2025)'."
+    },
+    {
+      "id": "lanm-2018-d16",
+      "kind": "prohibition",
+      "status": "repealed",
+      "instrument": "Luật An ninh mạng 2018 (24/2018/QH14)",
+      "article": "Điều 16",
+      "summary": "Thông tin chống Nhà nước, kích động bạo loạn, xâm phạm trật tự quản lý kinh tế. Hết hiệu lực từ 01/7/2026.",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-116-2025-qh15-468678.htm",
+      "relatedUrl": "https://congbao.chinhphu.vn/van-ban/luat-so-24-2018-qh14-26894.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "Luật 24/2018/QH14",
+          "issue": "775 + 776",
+          "url": "https://congbao.chinhphu.vn/cong-bao/775-776-26890.htm"
+        },
+        {
+          "document": "Luật 116/2025/QH15",
+          "issue": "35",
+          "url": "https://congbao.chinhphu.vn/cong-bao/35-46933.htm"
+        }
+      ],
+      "supersededBy": [
+        "lanm-2025-d13",
+        "lanm-2025-d14-d25"
+      ],
+      "note": "Không dùng làm căn cứ. Hết hiệu lực từ 01/07/2026 (Luật 116/2025 Điều 44 khoản 2)."
+    },
+    {
+      "id": "nd-52-2013-85-2021",
+      "kind": "obligation",
+      "status": "repealed",
+      "instrument": "Nghị định 52/2013/NĐ-CP, sửa đổi bởi NĐ 85/2021/NĐ-CP",
+      "article": "Toàn văn",
+      "summary": "Thương mại điện tử. Hết hiệu lực từ 01/7/2026, trừ quy định chuyển tiếp.",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-248-2026-nd-cp-469983.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 248/2026/NĐ-CP",
+          "issue": "407",
+          "url": "https://congbao.chinhphu.vn/cong-bao/407-47330.htm"
+        }
+      ],
+      "supersededBy": [
+        "ltmdt-2025-d6",
+        "nd-248-2026"
+      ],
+      "note": "Không dùng làm căn cứ. NĐ 248/2026 Điều 52 khoản 3 xác nhận hết hiệu lực; chuyển tiếp ở Điều 53 tới hết 30/06/2027."
+    },
+    {
+      "id": "nd-15-2020-14-2022",
+      "kind": "sanction",
+      "status": "partially-repealed",
+      "instrument": "Nghị định 15/2020/NĐ-CP (sửa đổi bởi NĐ 14/2022, NĐ 211/2025)",
+      "article": "Đã bãi bỏ: Chương II, III, IV; Điều 75, 77, 93a, 93b, 96, 98–106 Chương V; Chương VI, VII",
+      "summary": "Xử phạt bưu chính, viễn thông, tần số, CNTT, giao dịch điện tử. Phần thông tin trên mạng đã chuyển sang NĐ 174/2026.",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 174/2026/NĐ-CP",
+          "issue": "308",
+          "url": "https://congbao.chinhphu.vn/cong-bao/308-47227.htm"
+        }
+      ],
+      "supersededBy": [
+        "nd-174-2026-d93"
+      ],
+      "note": "NĐ 174/2026 Điều 117 khoản 2 bãi bỏ các phần trên (đối chiếu Công báo). Phần còn hiệu lực (Chương I và các điều khác của Chương V) là phần không có trong danh sách bãi bỏ; chưa đọc chính NĐ 15/2020."
+    },
+    {
+      "id": "nd-13-2023",
+      "kind": "prohibition",
+      "status": "repealed",
+      "instrument": "Nghị định 13/2023/NĐ-CP",
+      "article": "Toàn văn",
+      "summary": "Bảo vệ dữ liệu cá nhân. Hết hiệu lực từ 01/01/2026; sự đồng ý lập theo NĐ 13 vẫn có giá trị theo chuyển tiếp (Luật 91/2025 Điều 39).",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm",
+      "verified": true,
+      "verificationLevel": "official-text",
+      "verifiedOn": "2026-11-26",
+      "gazette": [
+        {
+          "document": "NĐ 356/2025/NĐ-CP",
+          "issue": "18",
+          "url": "https://congbao.chinhphu.vn/cong-bao/18-46924.htm"
+        },
+        {
+          "document": "Luật 91/2025/QH15",
+          "issue": "971 + 972",
+          "date": "2025-07-24",
+          "url": "https://congbao.chinhphu.vn/cong-bao/971-972-45574.htm"
+        }
+      ],
+      "supersededBy": [
+        "bvdlcn-2025",
+        "nd-356-2025"
+      ],
+      "note": "Không dùng làm căn cứ. NĐ 356/2025 Điều 42 khoản 2 bãi bỏ; sự đồng ý đã có theo NĐ 13 vẫn dùng tiếp (Luật 91/2025 Điều 39 khoản 1)."
+    }
+  ],
+  "references": [
+    {
+      "id": "intl-santa-clara",
+      "status": "active",
+      "instrument": "Santa Clara Principles 2.0",
+      "summary": "Chuẩn tự nguyện về minh bạch, thông báo và khiếu nại trong kiểm duyệt nội dung. Không phải căn cứ pháp lý.",
+      "url": "https://santaclaraprinciples.org/",
+      "note": "Trước đây ghi verified: true; chưa mở lại trong lần đối chiếu 18/11/2026."
+    },
+    {
+      "id": "intl-garm",
+      "status": "discontinued",
+      "instrument": "WFA GARM Brand Safety Floor and Suitability Framework",
+      "summary": "WFA ngừng GARM ngày 09/8/2024. Chỉ giữ như tài liệu tham khảo lịch sử.",
+      "url": "https://wfanet.org/knowledge/item/2024/08/09/wfa-discontinues-garm",
+      "note": "Đã đọc thông báo của WFA (18/11/2026)."
+    }
+  ]
+}

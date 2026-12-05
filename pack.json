@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "name": "vnf-legal-compliance",
+  "version": "1.1.1",
+  "released": "2026-12-05",
+  "note": "Bump version and released with every pack change: major when a schema or the meaning of a field changes, minor for terms, categories, exceptions, patterns or severities, patch for descriptions and golden cases. Consumers report a pack older than their freshness limit."
+}

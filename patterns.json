@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "description": "Co-occurrence rules: one phrase of each slot, in order, the whole match within `window` words, compared with and without diacritics. They replace sentence-shaped terms (a complete claim) so the public pack holds no ready-made sentence. A match acts like a term of that category and severity.",
+  "patterns": [
+    {
+      "id": "vi-sovereignty-claim",
+      "language": "vi",
+      "category": "national-security-sovereignty",
+      "severity": 2,
+      "reviewed": false,
+      "window": 8,
+      "slots": [
+        [
+          "hoàng sa",
+          "trường sa"
+        ],
+        [
+          "là của",
+          "thuộc",
+          "thuộc về"
+        ],
+        [
+          "trung quốc"
+        ]
+      ]
+    }
+  ]
+}

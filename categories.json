@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "severityScale": {
+    "1": "low",
+    "2": "medium",
+    "3": "high",
+    "4": "critical"
+  },
+  "actions": {
+    "allow": "Cho phép",
+    "mask": "Che từ, vẫn đăng",
+    "review": "Giữ lại chờ người kiểm duyệt",
+    "block": "Chặn, không đăng"
+  },
+  "defaultActionBySeverity": {
+    "1": "mask",
+    "2": "review",
+    "3": "block",
+    "4": "block"
+  },
+  "categories": [
+    {
+      "id": "profanity",
+      "nameVi": "Ngôn từ tục tĩu, xúc phạm",
+      "nameEn": "Profanity and insults",
+      "defaultSeverity": 2,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13"
+      ]
+    },
+    {
+      "id": "sexual",
+      "nameVi": "Khiêu dâm, đồi trụy",
+      "nameEn": "Sexual and pornographic",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lanm-2025-d16",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "shock",
+      "nameVi": "Nội dung gây sốc, ghê rợn",
+      "nameEn": "Shock and gore",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d16"
+      ]
+    },
+    {
+      "id": "hate-discrimination",
+      "nameVi": "Kỳ thị, phân biệt chủng tộc, giới, tôn giáo",
+      "nameEn": "Hate and discrimination",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lqc-2012-d8",
+        "lnkt-2010"
+      ]
+    },
+    {
+      "id": "violence-terrorism",
+      "nameVi": "Bạo lực, khủng bố, kích động",
+      "nameEn": "Violence and terrorism",
+      "defaultSeverity": 4,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lpckb-2013",
+        "blhs-2015"
+      ]
+    },
+    {
+      "id": "self-harm",
+      "nameVi": "Tự hại, tự sát",
+      "nameEn": "Self-harm",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d16",
+        "blhs-2015"
+      ],
+      "supportNotice": {
+        "vi": "Nếu bạn đang thấy quá sức chịu đựng, bạn không phải đối mặt một mình. Hãy nói với người bạn tin tưởng. Khi có nguy hiểm tức thời, gọi cấp cứu 115. Trẻ em và người dưới 18 tuổi có thể gọi Tổng đài quốc gia bảo vệ trẻ em 111 (miễn phí).",
+        "en": "If things feel like too much, you do not have to face it alone. Talk to someone you trust. In immediate danger, call 115 (emergency). Children and anyone under 18 can call the national child protection hotline 111 (free)."
+      }
+    },
+    {
+      "id": "national-security-sovereignty",
+      "nameVi": "An ninh quốc gia, chủ quyền lãnh thổ, xuyên tạc lịch sử",
+      "nameEn": "National security and territorial sovereignty",
+      "defaultSeverity": 4,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "drugs",
+      "nameVi": "Ma túy, chất cấm",
+      "nameEn": "Illegal drugs",
+      "defaultSeverity": 4,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lqc-2012-d8",
+        "ltmdt-2025-d6",
+        "lpcmt-2025"
+      ]
+    },
+    {
+      "id": "gambling",
+      "nameVi": "Cờ bạc, cá độ trái phép",
+      "nameEn": "Illegal gambling",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "lqc-2012-d8",
+        "ltmdt-2025-d6",
+        "blhs-2015"
+      ]
+    },
+    {
+      "id": "weapons",
+      "nameVi": "Vũ khí, vật liệu nổ, công cụ hỗ trợ",
+      "nameEn": "Weapons and explosives",
+      "defaultSeverity": 4,
+      "legalBases": [
+        "lanm-2025-d13",
+        "lqc-2012-d8",
+        "ltmdt-2025-d6",
+        "lqlsdvk-2024"
+      ]
+    },
+    {
+      "id": "fraud-scam",
+      "nameVi": "Lừa đảo, tín dụng đen",
+      "nameEn": "Fraud and scams",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "ltmdt-2025-d6",
+        "lbvqlntd-2023"
+      ]
+    },
+    {
+      "id": "counterfeit-ip",
+      "nameVi": "Hàng giả, hàng nhái, xâm phạm SHTT",
+      "nameEn": "Counterfeit and IP infringement",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13",
+        "ltmdt-2025-d6",
+        "lbvqlntd-2023",
+        "shtt-131-2025"
+      ]
+    },
+    {
+      "id": "misleading-advertising",
+      "nameVi": "Quảng cáo sai sự thật, so sánh 'nhất' không có căn cứ",
+      "nameEn": "Misleading advertising",
+      "defaultSeverity": 2,
+      "legalBases": [
+        "lqc-2012-d8",
+        "lbvqlntd-2023",
+        "lanm-2025-d7"
+      ]
+    },
+    {
+      "id": "personal-data",
+      "nameVi": "Lộ lọt dữ liệu cá nhân",
+      "nameEn": "Personal data exposure",
+      "defaultSeverity": 3,
+      "legalBases": [
+        "bvdlcn-2025",
+        "nd-356-2025",
+        "lanm-2025-d7"
+      ]
+    }
+  ],
+  "obligationsNote": "Nghĩa vụ của nền tảng (lọc, thời hạn gỡ, lưu nhật ký: nd-147-2024, lanm-2025-d14-d25, nd-248-2026, nd-327-2026) và xử phạt (nd-174-2026-d93, nd-330-2026) nằm trong legal-bases.json và FILING-BASIS.vi.md, không gắn vào từng nhóm."
+}

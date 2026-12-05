@@ -1,0 +1,16 @@
+{
+  "name": "vnf-legal-compliance",
+  "private": true,
+  "type": "module",
+  "description": "The VNF Legal & Compliance pack: prohibited-content terms, content categories, legal bases and media rules, as detection data.",
+  "license": "CC-BY-4.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/pack.mjs check",
+    "format": "node scripts/pack.mjs format",
+    "fetch-upstream": "node scripts/pack.mjs fetch-upstream .upstream",
+    "import": "node scripts/pack.mjs import .upstream"
+  }
+}

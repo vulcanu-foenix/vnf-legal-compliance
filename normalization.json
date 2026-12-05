@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "steps": [
+    "unicode-nfc",
+    "unicode-nfkc-per-chunk",
+    "lowercase",
+    "dotted-i",
+    "strip-zero-width",
+    "vietnamese-tone-placement",
+    "map-leetspeak",
+    "confusables-mixed-script",
+    "collapse-repeats",
+    "strip-diacritics-variant",
+    "strip-separators-variant",
+    "viqr-variant"
+  ],
+  "description": {
+    "unicode-nfc": "Chuẩn hóa Unicode NFC trước khi so khớp.",
+    "unicode-nfkc-per-chunk": "Chuẩn hóa NFKC từng cụm chữ (chữ full-width ｆｕｃｋ -> fuck). Cụm đổi độ dài thì span là cả cụm.",
+    "lowercase": "Chuyển chữ thường theo locale gốc.",
+    "dotted-i": "Chữ İ viết thường thành i cộng dấu chấm U+0307; dấu chấm bị bỏ để còn i.",
+    "strip-zero-width": "Bỏ ký tự vô hình U+200B..U+200D, U+2060, U+FEFF.",
+    "vietnamese-tone-placement": "Đưa dấu thanh về một kiểu đặt theo bảng vietnameseTonePlacement (hòa, thúy -> hoà, thuý) để hai kiểu gõ khớp như nhau. Mỗi cặp giữ nguyên độ dài nên vị trí (span) không đổi.",
+    "map-leetspeak": "Thay ký tự lách luật theo bảng leetspeak.",
+    "confusables-mixed-script": "Với từng từ (sau khi tách theo separators) có cả chữ Latin lẫn chữ viết khác, đổi chữ giống Latin qua bảng confusables (fuсk có с Cyrillic -> fuck). Từ chỉ một chữ viết giữ nguyên, kể cả khi dính với từ Latin qua dấu tách (сука,ok). Từ có nhiều chữ của chữ viết khác hơn chữ Latin thì làm ngược lại: chữ Latin được đổi sang chữ giống nó của chữ viết đó (сукa có a Latin -> сука). Hoà, hoặc chữ Latin không có chữ giống, thì đổi về Latin.",
+    "collapse-repeats": "Rút chuỗi lặp từ 3 ký tự trở lên về 1 (điiiiit -> địt). Từ chỉ gồm một ký tự lặp lại giữ 3 ký tự (xxxx -> xxx), để xxx không thành x.",
+    "strip-diacritics-variant": "Tạo biến thể không dấu: tách dấu NFD, bỏ dấu kết hợp, đ->d (lồn -> lon). Dùng cho tiếng Việt và các ngôn ngữ Latin.",
+    "strip-separators-variant": "Tạo biến thể bỏ khoảng trắng, dấu chấm, gạch (đ.ị.t, d i t -> dit).",
+    "viqr-variant": "Giải mã kiểu gõ VIQR theo bảng viqr thành cách đọc thứ hai (con di~ -> con dĩ); khớp từ đó là viqr, tối đa review."
+  },
+  "leetspeak": {
+    "0": "o",
+    "1": "i",
+    "3": "e",
+    "4": "a",
+    "5": "s",
+    "7": "t",
+    "8": "b",
+    "@": "a",
+    "$": "s",
+    "!": "i",
+    "|": "l",
+    "€": "e"
+  },
+  "vietnameseTeencode": {
+    "z": "d",
+    "j": "gi",
+    "f": "ph",
+    "k": "c",
+    "w": "qu",
+    "dz": "d"
+  },
+  "vietnameseTonePlacement": {
+    "òa": "oà",
+    "óa": "oá",
+    "ỏa": "oả",
+    "õa": "oã",
+    "ọa": "oạ",
+    "òe": "oè",
+    "óe": "oé",
+    "ỏe": "oẻ",
+    "õe": "oẽ",
+    "ọe": "oẹ",
+    "ùy": "uỳ",
+    "úy": "uý",
+    "ủy": "uỷ",
+    "ũy": "uỹ",
+    "ụy": "uỵ"
+  },
+  "zeroWidth": [
+    "​",
+    "‌",
+    "‍",
+    "⁠",
+    "﻿"
+  ],
+  "separators": [
+    " ",
+    ".",
+    "-",
+    "_",
+    "*",
+    "+",
+    "~",
+    ",",
+    "/",
+    ";"
+  ],
+  "substringLanguages": [
+    "ja",
+    "zh",
+    "th",
+    "ko"
+  ],
+  "viqr": {
+    "description": "VIQR typing, decoded as an extra reading of a chunk; matches from it are inexact (matchKind viqr, capped at review).",
+    "vowels": "aeiouyâăêôơư",
+    "tones": {
+      "'": "́",
+      "`": "̀",
+      "?": "̉",
+      "~": "̃",
+      ".": "̣"
+    },
+    "modifiers": {
+      "^": {
+        "vowels": "aeo",
+        "mark": "̂"
+      },
+      "(": {
+        "vowels": "a",
+        "mark": "̆"
+      },
+      "+": {
+        "vowels": "ou",
+        "mark": "̛"
+      }
+    },
+    "finalPunctuation": ".?"
+  },
+  "confusables": {
+    "а": "a",
+    "в": "b",
+    "е": "e",
+    "ё": "e",
+    "к": "k",
+    "м": "m",
+    "н": "h",
+    "о": "o",
+    "р": "p",
+    "с": "c",
+    "т": "t",
+    "у": "y",
+    "х": "x",
+    "і": "i",
+    "ї": "i",
+    "ј": "j",
+    "ѕ": "s",
+    "ԁ": "d",
+    "ԛ": "q",
+    "ԝ": "w",
+    "һ": "h",
+    "ѵ": "v",
+    "α": "a",
+    "β": "b",
+    "ε": "e",
+    "η": "n",
+    "ι": "i",
+    "κ": "k",
+    "ν": "v",
+    "ο": "o",
+    "ρ": "p",
+    "τ": "t",
+    "υ": "u",
+    "χ": "x",
+    "ϲ": "c",
+    "ω": "w",
+    "ս": "u",
+    "օ": "o",
+    "ո": "n",
+    "հ": "h",
+    "ց": "g",
+    "ւ": "i",
+    "զ": "q",
+    "ա": "w"
+  },
+  "confusablesNote": "Applied only to a word that mixes Latin letters with another script (fuсk with a Cyrillic с, fսck with an Armenian ս), so a genuinely Cyrillic or Greek word keeps its letters, also when a separator joins it to a Latin word in the same chunk (сука,ok)."
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "description": "Ordinary phrases that contain a term, or a form of it with missing diacritics. A match is dropped when an occurrence of one of its term's phrases covers the matched span. Exact matches compare phrases with diacritics; fallback matches (unaccented, accent-variant, compact, teencode) compare them without diacritics, and only when the typed marks are a subset of the phrase marks (con di and con đi fit con đi, con dĩ does not). Each phrase has at most policy.matching.maxNgram words. An exception with surfaces applies only on those surfaces (the walnut products only on listing, profile and tools; in chat óc chó stays a match).",
+  "exceptions": [
+    {
+      "language": "vi",
+      "term": "óc chó",
+      "note": "Quả óc chó (walnut) is a common product.",
+      "surfaces": [
+        "listing",
+        "profile",
+        "tools"
+      ],
+      "phrases": [
+        "hạt óc chó",
+        "quả óc chó",
+        "trái óc chó",
+        "nhân óc chó",
+        "sữa óc chó",
+        "dầu óc chó",
+        "bột óc chó",
+        "bánh óc chó",
+        "óc chó mỹ",
+        "óc chó úc",
+        "óc chó chile",
+        "óc chó rang",
+        "óc chó sấy",
+        "óc chó đỏ",
+        "óc chó vàng"
+      ]
+    },
+    {
+      "language": "vi",
+      "term": "con đĩ",
+      "note": "con đi (the child goes) is con đĩ with the tilde missing.",
+      "phrases": [
+        "con đi"
+      ]
+    }
+  ]
+}

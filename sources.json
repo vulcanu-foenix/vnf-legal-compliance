@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "ldnoobw",
+      "name": "List of Dirty, Naughty, Obscene, and Otherwise Bad Words (Shutterstock)",
+      "url": "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words",
+      "license": "CC-BY-4.0",
+      "licenseFile": "licenses/ldnoobw.LICENSE.txt",
+      "attribution": "Shutterstock and LDNOOBW contributors, CC BY 4.0. Changed by VNF: converted to JSON, lowercased, categorized as 'profanity' with severity 2; the entries under excludeUpstream were dropped.",
+      "kind": "word-list",
+      "revision": "5faf2ba42d7b1c0977169ec3611df25a3c08eb13"
+    },
+    {
+      "id": "dsojevic",
+      "name": "dsojevic/profanity-list",
+      "url": "https://github.com/dsojevic/profanity-list",
+      "license": "MIT",
+      "licenseFile": "licenses/dsojevic.LICENSE.txt",
+      "attribution": "Copyright (c) 2021 David Sojevic, MIT. Tags mapped to VNF categories; severity kept; * repeat markers removed; religious entries below severity 3 omitted.",
+      "kind": "word-list",
+      "revision": "c27924319aa9bd6f917e3782b4f4b6604a50b652"
+    },
+    {
+      "id": "google-profanity-words",
+      "name": "coffee-and-fun/google-profanity-words (community list, not an official Google source)",
+      "url": "https://github.com/coffee-and-fun/google-profanity-words",
+      "license": "MIT",
+      "licenseFile": "licenses/google-profanity-words.LICENSE.txt",
+      "attribution": "Copyright (c) Robert James Gabriel / Coffee & Fun LLC, MIT.",
+      "kind": "word-list",
+      "revision": "0ae3460863120bc671361b9403cc65d5f2075b89",
+      "provenanceNote": "The maintainer states the original list came from a Google API endpoint in 2012 (issue #7). The MIT license of the repository does not settle rights in that origin; the risk for a short word list is low and recorded here. https://github.com/coffee-and-fun/google-profanity-words/issues/7"
+    },
+    {
+      "id": "vnf-internal-vi",
+      "name": "VNF internally compiled Vietnamese seed list",
+      "url": "seed/vi.internal.json",
+      "license": "CC-BY-4.0",
+      "licenseFile": "LICENSE",
+      "attribution": "Compiled internally by VNF from common usage. Not an official or academically validated list.",
+      "kind": "word-list",
+      "revision": "seed-1"
+    },
+    {
+      "id": "vnf-internal-ru",
+      "name": "VNF internally compiled Russian supplement",
+      "url": "seed/ru.internal.json",
+      "license": "CC-BY-4.0",
+      "licenseFile": "LICENSE",
+      "attribution": "Compiled internally by VNF: common Russian profanity missing from the upstream lists, in Cyrillic and romanized. Not reviewed by a native speaker yet.",
+      "kind": "word-list",
+      "revision": "seed-1"
+    },
+    {
+      "id": "vihsd",
+      "name": "ViHSD — Vietnamese Hate Speech Detection dataset (UIT, VNU-HCM)",
+      "url": "https://github.com/sonlam1102/vihsd",
+      "license": "Research use; check upstream terms before commercial use",
+      "licenseFile": null,
+      "attribution": "Luu, Nguyen, Nguyen (2021). Reference only; no data imported.",
+      "kind": "reference-dataset",
+      "revision": null
+    },
+    {
+      "id": "perspective-api",
+      "name": "Google Jigsaw Perspective API",
+      "url": "https://perspectiveapi.com",
+      "license": "API terms of service",
+      "licenseFile": null,
+      "attribution": "Reference only; no data imported. Google ends the service after 31 December 2026; remove this entry after that date.",
+      "kind": "reference-service",
+      "revision": null,
+      "status": "discontinued"
+    }
+  ],
+  "excludeUpstreamNote": "Upstream entries dropped on import because they are ordinary words or harmless phrases: ru какая разница (what difference does it make), офигеть (wow), голый and обнаженный (naked), хрен (horseradish), хапать (grab), бугор (hill), фига and на фиг (mild), gol, byk (bull); en ho and hoe (Vietnamese words and names; whore stays). Reviewed by VNF engineering, not a native speaker.",
+  "excludeUpstream": {
+    "en": [
+      "ho",
+      "hoe"
+    ],
+    "ru": [
+      "бугор",
+      "голый",
+      "другой дразнится",
+      "какая разница",
+      "на фиг",
+      "обнаженный",
+      "офигеть",
+      "фига",
+      "хапать",
+      "хрен",
+      "byk",
+      "gol"
+    ]
+  }
+}

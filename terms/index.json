@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "total": 4329,
+  "languages": [
+    {
+      "language": "ar",
+      "file": "terms/ar.json",
+      "count": 58,
+      "dropped": 0
+    },
+    {
+      "language": "cs",
+      "file": "terms/cs.json",
+      "count": 41,
+      "dropped": 0
+    },
+    {
+      "language": "da",
+      "file": "terms/da.json",
+      "count": 20,
+      "dropped": 0
+    },
+    {
+      "language": "de",
+      "file": "terms/de.json",
+      "count": 66,
+      "dropped": 0
+    },
+    {
+      "language": "en",
+      "file": "terms/en.json",
+      "count": 1421,
+      "dropped": 0
+    },
+    {
+      "language": "eo",
+      "file": "terms/eo.json",
+      "count": 37,
+      "dropped": 0
+    },
+    {
+      "language": "es",
+      "file": "terms/es.json",
+      "count": 499,
+      "dropped": 0
+    },
+    {
+      "language": "fa",
+      "file": "terms/fa.json",
+      "count": 45,
+      "dropped": 0
+    },
+    {
+      "language": "fi",
+      "file": "terms/fi.json",
+      "count": 130,
+      "dropped": 0
+    },
+    {
+      "language": "fil",
+      "file": "terms/fil.json",
+      "count": 13,
+      "dropped": 0
+    },
+    {
+      "language": "fr",
+      "file": "terms/fr.json",
+      "count": 100,
+      "dropped": 0
+    },
+    {
+      "language": "fr-CA-u-sd-caqc",
+      "file": "terms/fr-CA-u-sd-caqc.json",
+      "count": 7,
+      "dropped": 0
+    },
+    {
+      "language": "ga",
+      "file": "terms/ga.json",
+      "count": 16,
+      "dropped": 0
+    },
+    {
+      "language": "hi",
+      "file": "terms/hi.json",
+      "count": 119,
+      "dropped": 0
+    },
+    {
+      "language": "hu",
+      "file": "terms/hu.json",
+      "count": 96,
+      "dropped": 0
+    },
+    {
+      "language": "it",
+      "file": "terms/it.json",
+      "count": 168,
+      "dropped": 0
+    },
+    {
+      "language": "ja",
+      "file": "terms/ja.json",
+      "count": 176,
+      "dropped": 4
+    },
+    {
+      "language": "kab",
+      "file": "terms/kab.json",
+      "count": 21,
+      "dropped": 0
+    },
+    {
+      "language": "ko",
+      "file": "terms/ko.json",
+      "count": 70,
+      "dropped": 2
+    },
+    {
+      "language": "nl",
+      "file": "terms/nl.json",
+      "count": 190,
+      "dropped": 0
+    },
+    {
+      "language": "no",
+      "file": "terms/no.json",
+      "count": 40,
+      "dropped": 0
+    },
+    {
+      "language": "pl",
+      "file": "terms/pl.json",
+      "count": 54,
+      "dropped": 0
+    },
+    {
+      "language": "pt",
+      "file": "terms/pt.json",
+      "count": 76,
+      "dropped": 0
+    },
+    {
+      "language": "ru",
+      "file": "terms/ru.json",
+      "count": 145,
+      "dropped": 0
+    },
+    {
+      "language": "sv",
+      "file": "terms/sv.json",
+      "count": 43,
+      "dropped": 0
+    },
+    {
+      "language": "th",
+      "file": "terms/th.json",
+      "count": 31,
+      "dropped": 0
+    },
+    {
+      "language": "tlh",
+      "file": "terms/tlh.json",
+      "count": 3,
+      "dropped": 0
+    },
+    {
+      "language": "tr",
+      "file": "terms/tr.json",
+      "count": 142,
+      "dropped": 0
+    },
+    {
+      "language": "vi",
+      "file": "terms/vi.json",
+      "count": 198,
+      "dropped": 0
+    },
+    {
+      "language": "zh",
+      "file": "terms/zh.json",
+      "count": 304,
+      "dropped": 31
+    }
+  ]
+}

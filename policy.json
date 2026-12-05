@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "description": "Maps lexicon and media signals to decisions. A word match is a signal, not a finding of illegality. Owned by this pack; the VNF Legal matcher applies it unchanged.",
+  "actionRank": {
+    "allow": 0,
+    "mask": 1,
+    "review": 2,
+    "block": 3
+  },
+  "combine": "strongest-action",
+  "languages": {
+    "default": [
+      "vi",
+      "en"
+    ],
+    "scriptDetection": {
+      "Han": [
+        "zh"
+      ],
+      "Hiragana": [
+        "ja"
+      ],
+      "Katakana": [
+        "ja"
+      ],
+      "Hangul": [
+        "ko"
+      ],
+      "Thai": [
+        "th"
+      ],
+      "Arabic": [
+        "ar",
+        "fa"
+      ],
+      "Cyrillic": [
+        "ru"
+      ]
+    },
+    "unknownLanguage": "reject",
+    "scriptDetectionNote": "Only scripts with native-script terms in the pack are detected. The Hindi list is romanized, so Devanagari is not detected; callers declare \"hi\" to check romanized Hindi. content:check fails if a detected script has no native terms.",
+    "context": {
+      "description": "Some terms are also ordinary words of the other language (lol, cc, db in Vietnamese; cum, mong, tit in English). Vietnamese context: a Vietnamese-only letter, or more Vietnamese than English marker words (markers compare without diacritics). English context: more English than Vietnamese markers and no Vietnamese-only letter. Per language, overlapTerms lists those terms and requireFor.overlapTerms names the context their exact matches need; other terms match in any context.",
+      "vi": {
+        "letters": "đăâêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịĩọỏốồổỗộớờởỡợụủũứừửữựỳỵỷỹ",
+        "markers": [
+          "anh",
+          "em",
+          "tao",
+          "may",
+          "mày",
+          "thang",
+          "con",
+          "nay",
+          "roi",
+          "khong",
+          "ko",
+          "k",
+          "vay",
+          "nhe",
+          "ne",
+          "oi",
+          "di",
+          "la",
+          "cua",
+          "va",
+          "voi",
+          "cho",
+          "ma",
+          "bo",
+          "nhu",
+          "thi",
+          "lam",
+          "qua",
+          "duoc",
+          "dc",
+          "gi",
+          "sao",
+          "chu",
+          "day"
+        ],
+        "requireFor": {
+          "teencode": "not-english-context",
+          "shortUnaccented": "not-english-context",
+          "shortUnaccentedMaxChars": 3,
+          "overlapTerms": "vietnamese-context"
+        },
+        "overlapTerms": [
+          "cave",
+          "cc",
+          "cl",
+          "db",
+          "lol",
+          "parky",
+          "replica",
+          "vl"
+        ]
+      },
+      "en": {
+        "markers": [
+          "the",
+          "an",
+          "is",
+          "are",
+          "was",
+          "be",
+          "on",
+          "in",
+          "of",
+          "to",
+          "for",
+          "and",
+          "or",
+          "that",
+          "that's",
+          "this",
+          "it",
+          "it's",
+          "you",
+          "my",
+          "we",
+          "our",
+          "with",
+          "at",
+          "so",
+          "not",
+          "do",
+          "does",
+          "have",
+          "has",
+          "email",
+          "please",
+          "thanks",
+          "down",
+          "up",
+          "what",
+          "how"
+        ],
+        "requireFor": {
+          "overlapTerms": "english-context"
+        },
+        "overlapTerms": [
+          "bum",
+          "cok",
+          "cox",
+          "cum",
+          "cums",
+          "dink",
+          "dinks",
+          "kum",
+          "kumer",
+          "kums",
+          "mong",
+          "nob",
+          "phuk",
+          "phuks",
+          "phuq",
+          "pis",
+          "poo",
+          "tit",
+          "tits",
+          "titt",
+          "wang",
+          "xx"
+        ]
+      }
+    }
+  },
+  "matching": {
+    "maxNgram": 6,
+    "maxTextBytes": 65536,
+    "maxTokens": 12000,
+    "minTermChars": {
+      "zh": 2,
+      "ja": 2,
+      "ko": 2
+    },
+    "accentedInput": "per-span",
+    "unaccentedFallbackMaxAction": "review",
+    "unaccentedFallbackExclude": {
+      "vi": [
+        "lon",
+        "du",
+        "di",
+        "deo",
+        "buoi",
+        "cac",
+        "diem",
+        "pho",
+        "nung",
+        "chich",
+        "cu",
+        "dai",
+        "dit"
+      ]
+    },
+    "teencodeLanguages": [
+      "vi"
+    ],
+    "teencodeMaxAction": "review",
+    "ambiguousMaxAction": "review",
+    "accentedInputNote": "Accent handling is decided per n-gram span, not per text. A span with no diacritics gets unaccented and teencode matching; a partially accented span is also matched in its de-accented form (accent-variant). Both use unaccentedFallbackExclude and are capped at unaccentedFallbackMaxAction.",
+    "accentVariant": "subset",
+    "accentVariantNote": "subset: an accent-variant match needs every diacritic the input has to appear on the same letter of the term, so marks may be missing (dịt mẹ, đit me) but not different (lớn is not lồn, dì is not đĩ). any: every de-accented equal span matches. Missing marks that still spell an ordinary word (con đi) are listed in exceptions.json.",
+    "compactForms": true,
+    "compactFormsNote": "Multi-word terms are also matched without spaces in their unaccented form (ditme), capped like the unaccented fallback.",
+    "compactMinChars": 5
+  },
+  "categoryMaxAction": {
+    "national-security-sovereignty": "review",
+    "drugs": "review",
+    "fraud-scam": "review",
+    "weapons": "review",
+    "misleading-advertising": "review",
+    "violence-terrorism": "review",
+    "gambling": "review",
+    "shock": "review"
+  },
+  "media": {
+    "unknownSignalAction": "review"
+  },
+  "legalGrounds": {
+    "unverifiedMaxAction": "block",
+    "unverifiedLabel": "policy-signal",
+    "verifiedLabel": "legal-basis",
+    "note": "A decision is a legal finding ('legal-basis') only when a deciding match rests on a prohibition that is verified and in force (legal-bases.json kind and status). Otherwise it is a platform-policy signal and must not be presented to users as a legal violation."
+  },
+  "surfaces": {
+    "chat": {
+      "mode": "inline",
+      "failAction": "block",
+      "excludeCategories": [
+        "misleading-advertising"
+      ],
+      "outcomes": {
+        "allow": "publish",
+        "mask": "publish-masked",
+        "review": "hold-message",
+        "block": "reject"
+      },
+      "ambiguousReviewOutcome": "publish-then-review"
+    },
+    "listing": {
+      "mode": "queued",
+      "failAction": "review",
+      "excludeCategories": [],
+      "outcomes": {
+        "allow": "publish",
+        "mask": "pending",
+        "review": "pending",
+        "block": "pending"
+      }
+    },
+    "profile": {
+      "mode": "queued",
+      "failAction": "review",
+      "excludeCategories": [],
+      "outcomes": {
+        "allow": "publish",
+        "mask": "pending",
+        "review": "pending",
+        "block": "pending"
+      }
+    },
+    "default": {
+      "mode": "inline",
+      "failAction": "review",
+      "excludeCategories": [],
+      "outcomes": {
+        "allow": "publish",
+        "mask": "publish-masked",
+        "review": "pending",
+        "block": "reject"
+      }
+    },
+    "tools": {
+      "mode": "inline",
+      "failAction": "review",
+      "excludeCategories": [],
+      "categoryAction": {
+        "drugs": "block",
+        "fraud-scam": "block",
+        "gambling": "block",
+        "misleading-advertising": "block",
+        "national-security-sovereignty": "block",
+        "violence-terrorism": "block",
+        "weapons": "block"
+      },
+      "outcomes": {
+        "allow": "publish",
+        "mask": "publish-masked",
+        "review": "warn-then-review",
+        "block": "reject"
+      }
+    }
+  },
+  "surfacesNote": "tools: public text of NiQ Tools paid items (mark name and note, flower signature and wish). categoryAction fixes the action of a category on that surface, in place of its severity action and categoryMaxAction: the seven sensitive categories block. The ambiguous, fallback and teencode caps still apply, so an ambiguous term (số một, cờ vàng, đa cấp) or an unaccented match stays a review. warn-then-review: the caller warns the author, who may fix the text or publish it blurred until a moderator reviews it.",
+  "unknownLanguageNote": "reject: a caller-declared language that has no list returns an input error. ignore: it is dropped and only known languages are checked.",
+  "mask": {
+    "replacement": "*",
+    "description": "mask results carry spans (start/end UTF-16 offsets in the NFC form of the input) and maskedText; callers must publish maskedText, never the original."
+  },
+  "shadow": {
+    "description": "When a service runs in shadow mode it returns allow/publish and logs the decision it would have made, to measure false positives on real traffic."
+  },
+  "retention": {
+    "excerptDays": 90,
+    "decisionLogDays": 730,
+    "maskPersonalDataInExcerpts": true,
+    "note": "Moderation data of the review queue. Excerpts of user content are masked for personal data before they enter the queue and deleted 90 days after the decision (Luật 91/2025 Điều 3 khoản 3, Điều 14). The decision log (item id, category, action, time, reviewer, no content) is kept 730 days (NĐ 147/2024 Điều 27 khoản 2, when the service is a social network). Callers may set their own values in their configuration."
+  },
+  "categoryMaxActionNote": "shock: text matches stay a review (the law forbids promoting violence, not mentioning it); the image-gore media rule still blocks as platform policy."
+}

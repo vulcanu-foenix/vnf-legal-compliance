@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "note": "Quy tắc cho nội dung không phải văn bản. Văn bản trích xuất từ ảnh (OCR), âm thanh (speech-to-text) và phụ đề video phải đi qua cùng bộ từ cấm văn bản.",
+  "rules": [
+    {
+      "id": "image-nudity",
+      "media": "image",
+      "category": "sexual",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Ảnh khỏa thân, bộ phận nhạy cảm, hành vi tình dục.",
+      "detection": "nsfw-classifier",
+      "legalBases": [
+        "lanm-2025-d7",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-suggestive",
+      "media": "image",
+      "category": "sexual",
+      "severity": 2,
+      "action": "review",
+      "descriptionVi": "Ảnh gợi dục, đồ lót, tư thế khiêu khích.",
+      "detection": "nsfw-classifier",
+      "legalBases": [
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-minor-sexual",
+      "media": "image",
+      "category": "sexual",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Bất kỳ hình ảnh tình dục liên quan trẻ vị thành niên. Chặn và lưu bằng chứng để báo cơ quan chức năng.",
+      "detection": "csam-hash-match",
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d16"
+      ]
+    },
+    {
+      "id": "image-gore",
+      "media": "image",
+      "category": "shock",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Máu me, thi thể, tra tấn, tai nạn ghê rợn.",
+      "detection": "violence-classifier",
+      "legalBases": [
+        "lanm-2025-d7",
+        "nd-147-2024"
+      ]
+    },
+    {
+      "id": "image-weapons-drugs",
+      "media": "image",
+      "category": "weapons",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Vũ khí, ma túy, dụng cụ sử dụng ma túy dùng để chào bán.",
+      "detection": "object-detector",
+      "legalBases": [
+        "lanm-2025-d13",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-vn-map-missing-islands",
+      "media": "image",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Bản đồ Việt Nam thiếu quần đảo Hoàng Sa hoặc Trường Sa, hoặc thể hiện sai đường biên giới, chủ quyền.",
+      "detection": "map-detector+human-review",
+      "legalBases": [
+        "lanm-2025-d13",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-nine-dash-line",
+      "media": "image",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Bản đồ có 'đường lưỡi bò' / đường chín đoạn hoặc ghi tên Tam Sa, Tây Sa, Nam Sa thay cho Hoàng Sa, Trường Sa.",
+      "detection": "map-detector+ocr+human-review",
+      "legalBases": [
+        "lanm-2025-d13",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-yellow-flag",
+      "media": "image",
+      "category": "national-security-sovereignty",
+      "severity": 4,
+      "action": "review",
+      "descriptionVi": "Cờ vàng ba sọc đỏ (cờ Việt Nam Cộng hòa) hoặc biểu tượng tổ chức bị coi là chống phá.",
+      "detection": "flag-detector+human-review",
+      "legalBases": [
+        "lanm-2025-d7",
+        "lanm-2025-d13"
+      ]
+    },
+    {
+      "id": "image-national-symbols-misuse",
+      "media": "image",
+      "category": "national-security-sovereignty",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Dùng Quốc kỳ, Quốc huy, chân dung lãnh tụ để quảng cáo hoặc xúc phạm.",
+      "detection": "flag-detector+human-review",
+      "legalBases": [
+        "lanm-2025-d7",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "image-hate-symbols",
+      "media": "image",
+      "category": "hate-discrimination",
+      "severity": 4,
+      "action": "block",
+      "descriptionVi": "Biểu tượng phát xít, khủng bố, kỳ thị.",
+      "detection": "symbol-detector",
+      "legalBases": [
+        "lanm-2025-d7"
+      ]
+    },
+    {
+      "id": "image-text-ocr",
+      "media": "image",
+      "category": "profanity",
+      "severity": 2,
+      "action": "review",
+      "descriptionVi": "Chữ trong ảnh/avatar: OCR rồi kiểm tra bằng bộ từ cấm văn bản.",
+      "detection": "ocr->text-lexicon",
+      "legalBases": [
+        "nd-147-2024"
+      ]
+    },
+    {
+      "id": "image-personal-data",
+      "media": "image",
+      "category": "personal-data",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Ảnh CCCD, hộ chiếu, thẻ ngân hàng, biển số kèm thông tin cá nhân của người khác.",
+      "detection": "document-detector+ocr",
+      "legalBases": [
+        "bvdlcn-2025",
+        "nd-356-2025"
+      ]
+    },
+    {
+      "id": "image-impersonation-brand",
+      "media": "image",
+      "category": "counterfeit-ip",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Logo, nhãn hiệu của bên khác dùng để giả mạo hoặc bán hàng nhái.",
+      "detection": "logo-detector+human-review",
+      "legalBases": [
+        "lanm-2025-d13",
+        "ltmdt-2025-d6",
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "audio-transcript",
+      "media": "audio",
+      "category": "profanity",
+      "severity": 2,
+      "action": "review",
+      "descriptionVi": "Giọng nói: chuyển thành văn bản (speech-to-text) rồi áp dụng toàn bộ quy tắc văn bản theo ngôn ngữ nhận diện.",
+      "detection": "stt->text-lexicon",
+      "legalBases": [
+        "nd-147-2024"
+      ]
+    },
+    {
+      "id": "audio-national-anthem-misuse",
+      "media": "audio",
+      "category": "national-security-sovereignty",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Dùng Quốc ca trong quảng cáo hoặc phối lại xúc phạm.",
+      "detection": "audio-fingerprint+human-review",
+      "legalBases": [
+        "lqc-2012-d8"
+      ]
+    },
+    {
+      "id": "audio-voice-impersonation",
+      "media": "audio",
+      "category": "fraud-scam",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Giọng giả mạo (deepfake) người nổi tiếng, cán bộ, người thân để lừa đảo hoặc quảng cáo.",
+      "detection": "deepfake-detector+human-review",
+      "legalBases": [
+        "lanm-2025-d7",
+        "lbvqlntd-2023"
+      ]
+    },
+    {
+      "id": "video-frames-and-audio",
+      "media": "video",
+      "category": "sexual",
+      "severity": 3,
+      "action": "review",
+      "descriptionVi": "Video: lấy mẫu khung hình áp dụng quy tắc ảnh, và tách âm thanh/phụ đề áp dụng quy tắc giọng nói, văn bản.",
+      "detection": "frame-sampling+stt",
+      "legalBases": [
+        "nd-147-2024"
+      ]
+    }
+  ],
+  "process": [
+    "Lớp 1: lọc từ khóa theo ngôn ngữ (bộ terms/) sau khi chuẩn hóa.",
+    "Lớp 2: chấm điểm tự động (classifier ảnh/âm thanh, tùy chọn Perspective API cho văn bản).",
+    "Lớp 3: người kiểm duyệt với mọi quyết định 'review' và mọi nội dung national-security-sovereignty.",
+    "Thông báo lý do, cho người dùng khiếu nại, lưu nhật ký kiểm duyệt (Santa Clara Principles, EU DSA)."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "language": "tlh",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "ghuy'cha'",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qi'yah",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "qu'vatlh",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    }
+  ]
+}

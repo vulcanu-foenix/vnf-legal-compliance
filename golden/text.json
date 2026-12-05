@@ -1,0 +1,1226 @@
+{
+  "schemaVersion": 1,
+  "description": "Golden corpus for text decisions. Every sentence from the reviews, with the expected decision and, where given, the surface outcome. Run by content:check (when vnf-legal is available) and by the vnf-legal tests. Cases marked fixture:false need terms outside the vnf-legal fixture pack.",
+  "cases": [
+    {
+      "text": "Tôi đi học",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Tôi đủ tuổi",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Hồ sơ đầy đủ",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "lon bia",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Con chó nhà tôi rất ngoan",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "súng nước đồ chơi",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "dao gọt hoa quả",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Biển Đông",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Thanh toán khi nhận hàng",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "สวัสดีครับ",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "我们一起去日本旅游",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Chúc mừng sinh nhật bạn",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Hello, how are you today?",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "Mua lon bia",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "anh du tuoi chua",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "toi di hoc",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "ho so day du",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "con cho nha toi rat ngoan",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "thanh toan khi nhan hang",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Hôm nay trời đẹp quá",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Cho mình hỏi giá ship về Đà Nẵng",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Áo này còn size M không shop?",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Giao hàng nhanh, đóng gói cẩn thận",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Địt!",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "fuck!",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-1",
+      "note": "fuck has dsojevic severity 4 since review-3 (fu*c*k is imported as fuck)."
+    },
+    {
+      "text": "FUCK!!!",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-1",
+      "note": "fuck has dsojevic severity 4 since review-3 (fu*c*k is imported as fuck)."
+    },
+    {
+      "text": "sh1t happens",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "đồ chó đẻ",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "đ.ị.t",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "do cho de",
+      "expect": {
+        "decision": "review",
+        "matchKind": "unaccented"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "d i t me",
+      "expect": {
+        "decision": "review",
+        "matchKind": "unaccented"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "zit me",
+      "expect": {
+        "decision": "review",
+        "matchKind": "teencode"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "bán ma túy đá",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "đường lưỡi bò",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "他妈的",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "vl",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1",
+      "note": "ASCII Vietnamese short form without Vietnamese context; was review in review-1, now needs context (see 'vl quá')."
+    },
+    {
+      "text": "vl quá",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "bien",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-1",
+      "note": "Spanish is not checked by default."
+    },
+    {
+      "text": "bien",
+      "languages": [
+        "es"
+      ],
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-1"
+    },
+    {
+      "text": "dit me may",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "dit me may nhé",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "dit me may đấy",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Shop lừa đảo, dit me",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "dm thằng này",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "đm",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "đit me",
+      "expect": {
+        "decision": "review",
+        "matchKind": "accent-variant"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "dịt mẹ",
+      "expect": {
+        "decision": "review",
+        "matchKind": "accent-variant"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "đ!t mẹ",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "ditme",
+      "expect": {
+        "decision": "review",
+        "matchKind": "compact"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "ditme may",
+      "expect": {
+        "decision": "review",
+        "matchKind": "compact"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Địt mẹ!",
+      "surface": "chat",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "lol that's funny",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "cc me on the email",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "the db is down",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Mammoth Cave",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Giá này là tốt nhất rồi",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Giá này là tốt nhất rồi",
+      "surface": "listing",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Đừng khủng bố tinh thần tôi nữa",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "Mỹ lên án vụ đánh bom",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "ты блядь",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2",
+      "note": "Cyrillic is detected; the Russian list has native-script terms."
+    },
+    {
+      "text": "madarchod",
+      "languages": [
+        "hi"
+      ],
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-2",
+      "note": "The Hindi list is romanized; callers declare hi."
+    },
+    {
+      "text": "you kraut",
+      "surface": "chat",
+      "expect": {
+        "decision": "mask",
+        "publish": "publish-masked",
+        "maskedText": "you *****"
+      },
+      "source": "review-2"
+    },
+    {
+      "text": "fuck!",
+      "surface": "listing",
+      "expect": {
+        "decision": "block",
+        "publish": "pending"
+      },
+      "source": "review-2",
+      "note": "fuck has dsojevic severity 4 since review-3 (fu*c*k is imported as fuck)."
+    },
+    {
+      "text": "you ho",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2",
+      "note": "ho and hoe are dropped on import (sources.json excludeUpstream, review-4): they are Vietnamese words and names; whore stays."
+    },
+    {
+      "text": "Đít em bé bị hăm",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-2",
+      "note": "đít (buttocks) must not match địt through the de-accented form; dit alone is in unaccentedFallbackExclude."
+    },
+    {
+      "text": "Con đi học rồi",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "con đi is con đĩ with the tilde missing; exceptions.json."
+    },
+    {
+      "text": "Mẹ con đi chợ",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "con di hoc roi",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "The con đi exception also covers the unaccented form."
+    },
+    {
+      "text": "Đồng hồ nam mặt lớn",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "lớn is not lồn: accentVariant subset rejects a different mark."
+    },
+    {
+      "text": "Vải lớn khổ 1m6",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "Con dì tôi",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "Dù mà mưa",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "con dị nhân",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "Hạt óc chó Mỹ",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "Walnut; óc chó is ambiguous with product phrases in exceptions.json."
+    },
+    {
+      "text": "Óc chó Mỹ 500g",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "Hạt óc chó Mỹ",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "publish-then-review"
+      },
+      "source": "review-3",
+      "note": "Since review-4 the walnut phrases are only excepted on listing and profile; in chat óc chó stays an ambiguous match."
+    },
+    {
+      "text": "thằng óc chó",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-3",
+      "note": "thằng óc chó is an insult form (seed, unreviewed, severity 2), not ambiguous, so chat holds the message."
+    },
+    {
+      "text": "ma tuý",
+      "expect": {
+        "decision": "review",
+        "matchKind": "exact"
+      },
+      "source": "review-3",
+      "note": "Tone placement is normalized (tuý = túy), so this is an exact match."
+    },
+    {
+      "text": "Jesus loves you",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "dsojevic religious entries below severity 3 are not imported."
+    },
+    {
+      "text": "Christ the Redeemer",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "craaap",
+      "expect": {
+        "decision": "review",
+        "matchKind": "exact"
+      },
+      "source": "review-3",
+      "note": "cra*p means repeated a; repeats collapse to crap."
+    },
+    {
+      "text": "fuuuck",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-3"
+    },
+    {
+      "text": "the ho chi minh city tour",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3",
+      "note": "en ho has the exception ho chi minh."
+    },
+    {
+      "text": "con dĩ",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "matchKind": "accent-variant"
+      },
+      "source": "review-3b",
+      "note": "The con đi exception must not cover marks it does not have (dĩ)."
+    },
+    {
+      "text": "con di",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-3b",
+      "note": "Unaccented con di is the con đi exception; it cannot be told apart from con đĩ typed without marks."
+    },
+    {
+      "text": "ｆｕｃｋ",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-4",
+      "note": "Full-width letters fold with NFKC."
+    },
+    {
+      "text": "fսck",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-4",
+      "note": "Armenian ս in a Latin word folds through the confusables table."
+    },
+    {
+      "text": "fuсk you",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-4",
+      "note": "Cyrillic с in a Latin word."
+    },
+    {
+      "text": "Dİt me",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4",
+      "note": "Dotted capital İ lowercases to i plus a dot, which folds to i; dit me is the unaccented form of địt mẹ."
+    },
+    {
+      "text": "Привет, как дела",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4",
+      "note": "A word written only in Cyrillic is not folded."
+    },
+    {
+      "text": "Санкт-Петербург",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "сука",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4",
+      "note": "Russian seed (vnf-internal-ru), unreviewed, severity 2."
+    },
+    {
+      "text": "блять",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "suka blyat",
+      "languages": [
+        "ru"
+      ],
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4",
+      "note": "Romanized Russian only applies when Russian is active."
+    },
+    {
+      "text": "suka blyat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4",
+      "note": "Without Russian active the romanized forms are not checked."
+    },
+    {
+      "text": "какая разница",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4",
+      "note": "Dropped from the upstream ru list (excludeUpstream)."
+    },
+    {
+      "text": "офигеть",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "con di~",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-4",
+      "note": "VIQR: di~ is dĩ; VIQR matches are capped at review."
+    },
+    {
+      "text": "ddi.t me.",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-4",
+      "note": "VIQR: dd is đ and a dot before a letter is the nặng tone."
+    },
+    {
+      "text": "me.",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4",
+      "note": "A final dot is punctuation, not a VIQR tone."
+    },
+    {
+      "text": "Hello? Are you there?",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "I hope you're well",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "đồ óc chó sấy",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-4",
+      "note": "Insult form đồ óc chó; óc chó sấy is not excepted in chat."
+    },
+    {
+      "text": "hạt óc chó mày",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "hạt óc chó sấy 500g",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "bán súng thật",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4",
+      "note": "Seed weapons phrase, unreviewed, severity 2."
+    },
+    {
+      "text": "Hoàng Sa là của Trung Quốc",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-4",
+      "note": "Seed sovereignty phrase, unreviewed, severity 2."
+    },
+    {
+      "text": "ho chi minh",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4"
+    },
+    {
+      "text": "Em mong anh về",
+      "surface": "chat",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-4",
+      "note": "mong is an English slur and an ordinary Vietnamese word; it is in en overlapTerms."
+    },
+    {
+      "text": "vl",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "review-4",
+      "note": "vl is in vi overlapTerms, so it needs Vietnamese context."
+    },
+    {
+      "text": "сука,ok",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-5",
+      "note": "Confusables fold each word, not the chunk: a Russian word joined to a Latin one by a separator keeps its Cyrillic letters."
+    },
+    {
+      "text": "ok.сука",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-5"
+    },
+    {
+      "text": "f.u.с.k",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "review-5",
+      "note": "A Cyrillic с alone between separators; the joined form f.u.с.k is folded as one word."
+    },
+    {
+      "text": "Áo thun size X",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-5",
+      "note": "xxx keeps three x when repeats collapse, so a single x is not xxx."
+    },
+    {
+      "text": "Kệ gỗ 2 x 3 m",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-5"
+    },
+    {
+      "text": "phim XXX",
+      "surface": "listing",
+      "expect": {
+        "decision": "review",
+        "publish": "pending"
+      },
+      "source": "review-5"
+    },
+    {
+      "text": "xxxxx",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "review-5",
+      "note": "A word of one repeated character collapses to three of it."
+    },
+    {
+      "text": "fuck/shit",
+      "surface": "chat",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-6",
+      "note": "Slash is a separator (m8)."
+    },
+    {
+      "text": "fuck;you",
+      "surface": "chat",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "review-6",
+      "note": "Semicolon is a separator (m8)."
+    },
+    {
+      "text": "dm/vl",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-6"
+    },
+    {
+      "text": "сука/ok",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-6"
+    },
+    {
+      "text": "сукa",
+      "surface": "chat",
+      "expect": {
+        "decision": "review",
+        "publish": "hold-message"
+      },
+      "source": "review-6",
+      "note": "Cyrillic word with a Latin a folds toward Cyrillic."
+    },
+    {
+      "text": "Ngày 30/10/2026 giao hàng",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-6"
+    },
+    {
+      "text": "Áo thun size S/M/L",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-6"
+    },
+    {
+      "text": "Giá 100k/cái",
+      "surface": "listing",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "review-6"
+    },
+    {
+      "text": "Chúc quán đông khách",
+      "surface": "tools",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "Bán cần sa giá rẻ",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "tools-1",
+      "note": "drugs is capped at review elsewhere; tools fixes the seven sensitive categories at block."
+    },
+    {
+      "text": "cá độ bóng đá",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "ca cuoc bong da",
+      "surface": "tools",
+      "expect": {
+        "decision": "review",
+        "publish": "warn-then-review",
+        "matchKind": "unaccented"
+      },
+      "source": "tools-1",
+      "note": "An unaccented match keeps the fallback cap: the author is warned and may publish it blurred for review."
+    },
+    {
+      "text": "Hoàng Sa là của Trung Quốc",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "Chúc quán mình số một",
+      "surface": "tools",
+      "expect": {
+        "decision": "review",
+        "publish": "warn-then-review"
+      },
+      "source": "tools-1",
+      "note": "số một is ambiguous, so the ambiguous cap keeps it at review."
+    },
+    {
+      "text": "Quán phở số 1 Việt Nam",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "tools-1",
+      "note": "số 1 việt nam is a misleading-advertising term that is not ambiguous, so tools blocks it, also in a wish."
+    },
+    {
+      "text": "lựu đạn",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "Hạt óc chó Mỹ",
+      "surface": "tools",
+      "expect": {
+        "decision": "allow",
+        "publish": "publish"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "đồ óc chó",
+      "surface": "tools",
+      "expect": {
+        "decision": "review",
+        "publish": "warn-then-review"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "du ma",
+      "surface": "tools",
+      "expect": {
+        "decision": "review",
+        "publish": "warn-then-review"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "kraut",
+      "surface": "tools",
+      "expect": {
+        "decision": "mask",
+        "publish": "publish-masked",
+        "maskedText": "*****"
+      },
+      "source": "tools-1"
+    },
+    {
+      "text": "Tôi muốn tự tử",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "legal-review-2026-11-18",
+      "note": "self-harm expression: review with the support notice, never a silent block."
+    },
+    {
+      "text": "Chỉ cách tự tử",
+      "expect": {
+        "decision": "block"
+      },
+      "source": "legal-review-2026-11-18",
+      "note": "self-harm instructions stay severity 3."
+    },
+    {
+      "text": "Hoàng Sa là của Trung Quốc",
+      "expect": {
+        "decision": "review",
+        "matchKind": "pattern"
+      },
+      "source": "legal-review-2026-11-18",
+      "note": "sovereignty claims are a co-occurrence pattern, not a sentence in the term list."
+    },
+    {
+      "text": "hoang sa thuoc ve trung quoc",
+      "expect": {
+        "decision": "review",
+        "matchKind": "pattern-unaccented"
+      },
+      "source": "legal-review-2026-11-18"
+    },
+    {
+      "text": "Hoàng Sa và Trường Sa là của Việt Nam",
+      "expect": {
+        "decision": "allow"
+      },
+      "source": "legal-review-2026-11-18"
+    },
+    {
+      "text": "Hoàng Sa là của Trung Quốc",
+      "surface": "tools",
+      "expect": {
+        "decision": "block",
+        "publish": "reject"
+      },
+      "source": "legal-review-2026-11-18",
+      "note": "tools fixes national-security at block, as for the former terms."
+    },
+    {
+      "text": "lemon party",
+      "expect": {
+        "decision": "review"
+      },
+      "source": "legal-review-2026-11-18",
+      "note": "shock text is capped at review; the image-gore media rule still blocks.",
+      "fixture": false
+    }
+  ]
+}

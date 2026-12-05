@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "language": "ar",
+  "matchMode": "word",
+  "terms": [
+    {
+      "term": "ابن حرام",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "ابن زنا",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "احتلام",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "اخرس",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "اغتصاب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "اللعنة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "انقلع",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "بز",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "بزاز",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "بظر",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "بيضان",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "تبا",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "تفو",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "تفو عليك",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "تمص",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "ثدي",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "جماع",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "حلمة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "حمار",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "خرا",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "خراء",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "خنثي",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "خول",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "زب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "سحاق",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "سحاقية",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "سكس",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "شاذ",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "شرج",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "شرموطة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "شهوة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "طيز",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "عاهرة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "عرص",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "فرج",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "قحبة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "قذر",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "قرف",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "قضيب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "كس",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw",
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "كلب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "لبوة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "لحس",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "لعق",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "لعنة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "لواط",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "لوطي",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "مبادل",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "متناك",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "متناكة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "مص",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "مفلقسة",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "نيك",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "ldnoobw"
+      ]
+    },
+    {
+      "term": "يا ابن الكلب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "يا حمار",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "يا كلب",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "يلعن أبوك",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    },
+    {
+      "term": "يلعن شكلك",
+      "category": "profanity",
+      "severity": 2,
+      "sources": [
+        "google-profanity-words"
+      ]
+    }
+  ]
+}

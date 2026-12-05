@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "language": "ru",
+  "source": "vnf-internal-ru",
+  "note": "Russian profanity missing from the upstream lists. Romanized forms (suka, blyat) only apply when Russian is active (declared, a default language, or Cyrillic detected). Not reviewed by a native speaker yet.",
+  "groups": [
+    {
+      "category": "profanity",
+      "severity": 2,
+      "reviewed": false,
+      "terms": [
+        "бля",
+        "блять",
+        "ебало",
+        "сука",
+        "blyat",
+        "suka"
+      ]
+    }
+  ]
+}
